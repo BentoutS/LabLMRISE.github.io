@@ -11,21 +11,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg: #F6F7FB;
+    --bg: #F1F5F9;
     --bg-panel: #FFFFFF;
-    --bg-panel-alt: #EFF2FA;
-    --bg-raised: #E7EBF6;
-    --accent-violet: #6F4CE0;
-    --accent-cyan: #0EA5B7;
+    --bg-panel-alt: #EAF4FA;
+    --bg-raised: #DCEAF5;
+    --accent-violet: #2563EB;
+    --accent-cyan: #0891B2;
     --accent-amber: #C97F12;
-    --text: #171D33;
-    --text-muted: #4E5872;
-    --text-dim: #838DA8;
-    --border: rgba(23,29,51,0.09);
-    --border-strong: rgba(23,29,51,0.18);
+    --text: #0B1930;
+    --text-muted: #42566F;
+    --text-dim: #64748B;
+    --border: rgba(11,25,48,0.09);
+    --border-strong: rgba(11,25,48,0.18);
     --radius: 14px;
-    --shadow-sm: 0 1px 2px rgba(23,29,51,0.04), 0 1px 1px rgba(23,29,51,0.03);
-    --shadow-md: 0 10px 30px rgba(23,29,51,0.07), 0 2px 8px rgba(23,29,51,0.04);
+    --shadow-sm: 0 1px 2px rgba(11,25,48,0.04), 0 1px 1px rgba(11,25,48,0.03);
+    --shadow-md: 0 10px 30px rgba(11,25,48,0.07), 0 2px 8px rgba(11,25,48,0.04);
     --display: 'Space Grotesk', sans-serif;
     --body: 'Inter', sans-serif;
     --mono: 'IBM Plex Mono', monospace;
@@ -52,9 +52,9 @@
     content:"";
     position: fixed; inset: 0;
     background-image:
-      radial-gradient(circle at 15% 8%, rgba(111,76,224,0.09), transparent 40%),
+      radial-gradient(circle at 15% 8%, rgba(37,99,235,0.09), transparent 40%),
       radial-gradient(circle at 88% 18%, rgba(14,165,183,0.08), transparent 42%),
-      radial-gradient(circle at 50% 95%, rgba(111,76,224,0.06), transparent 45%);
+      radial-gradient(circle at 50% 95%, rgba(37,99,235,0.06), transparent 45%);
     pointer-events: none;
     z-index: 0;
   }
@@ -170,8 +170,8 @@
     margin-top: -6px; letter-spacing: .04em;
   }
   svg.net{ width: 100%; height: auto; }
-  .net-line{ stroke: rgba(111,76,224,0.28); stroke-width: 1.4; }
-  .net-node{ fill: var(--bg-panel); stroke: var(--accent-cyan); stroke-width: 1.8; filter: drop-shadow(0 2px 6px rgba(23,29,51,0.08)); transition: fill .2s, stroke .2s, transform .2s; }
+  .net-line{ stroke: rgba(37,99,235,0.28); stroke-width: 1.4; }
+  .net-node{ fill: var(--bg-panel); stroke: var(--accent-cyan); stroke-width: 1.8; filter: drop-shadow(0 2px 6px rgba(11,25,48,0.08)); transition: fill .2s, stroke .2s, transform .2s; }
   .net-node.hub{ fill: url(#hubGrad); stroke: none; }
   .net-node-group{ cursor: pointer; }
   .net-node-group:hover .net-node{ stroke: var(--accent-violet); transform: scale(1.08); transform-origin: center; }
@@ -229,7 +229,7 @@
   }
   .quote-panel::before{
     content:""; position:absolute; inset:0;
-    background: radial-gradient(circle at 15% 15%, rgba(111,76,224,0.10), transparent 45%),
+    background: radial-gradient(circle at 15% 15%, rgba(37,99,235,0.10), transparent 45%),
                 radial-gradient(circle at 85% 85%, rgba(14,165,183,0.10), transparent 45%);
     pointer-events:none;
   }
@@ -320,13 +320,13 @@
     display:flex; align-items:center; justify-content:center;
   }
   .banner-icon{ width: 42px; height: 42px; stroke: rgba(255,255,255,0.9); opacity: .95; }
-  .tcard-hue-1{ background: linear-gradient(135deg, #0EA5B7, #6F4CE0); }
-  .tcard-hue-2{ background: linear-gradient(135deg, #6F4CE0, #C97F12); }
-  .tcard-hue-3{ background: linear-gradient(135deg, #2962B4, #0EA5B7); }
+  .tcard-hue-1{ background: linear-gradient(135deg, #0891B2, #2563EB); }
+  .tcard-hue-2{ background: linear-gradient(135deg, #2563EB, #C97F12); }
+  .tcard-hue-3{ background: linear-gradient(135deg, #2962B4, #0891B2); }
   .tcard-hue-4{ background: linear-gradient(135deg, #8B6BF2, #2962B4); }
-  .tcard-hue-5{ background: linear-gradient(135deg, #0EA5B7, #2E8B57); }
-  .tcard-hue-6{ background: linear-gradient(135deg, #2E8B57, #0EA5B7); }
-  .tcard-hue-7{ background: linear-gradient(135deg, #C97F12, #6F4CE0); }
+  .tcard-hue-5{ background: linear-gradient(135deg, #0891B2, #2E8B57); }
+  .tcard-hue-6{ background: linear-gradient(135deg, #2E8B57, #0891B2); }
+  .tcard-hue-7{ background: linear-gradient(135deg, #C97F12, #2563EB); }
   .tcard-hue-8{ background: linear-gradient(135deg, #2962B4, #C97F12); }
 
   .m-cell{ display:flex; align-items:center; gap: 9px; }
@@ -393,7 +393,7 @@
   }
   .badge.permanent{ background: rgba(14,165,183,0.12); color: var(--accent-cyan); }
   .badge.associe{ background: rgba(201,127,18,0.12); color: var(--accent-amber); }
-  .badge.chef{ background: rgba(111,76,224,0.13); color: var(--accent-violet); }
+  .badge.chef{ background: rgba(37,99,235,0.13); color: var(--accent-violet); }
 
   .profile-links{ display:flex; align-items:center; gap: 8px; }
   .profile-links a{
@@ -518,6 +518,15 @@
   html[dir="rtl"] .tcard-id,
   html[dir="rtl"] .lead{ direction: rtl; }
 </style>
+
+<style>
+.hero{background:linear-gradient(125deg,#eaf5ff 0%,#fff 55%,#e0f7fa 100%)}
+header{box-shadow:0 4px 24px #0b193012} .nav-links{gap:16px}
+#news{background:linear-gradient(150deg,#0b1930,#12375c);color:white;padding:56px 0} #news .section-head h2{color:white} #news .section-head p,#news-status{color:#cbddeb} #news .eyebrow{color:#67e8f9}
+#news-filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0} #news-filters button{font:inherit;font-size:13px;border:1px solid #527394;background:transparent;color:white;padding:8px 14px;border-radius:24px;cursor:pointer} #news-filters button.active{background:#fff;color:#0b1930}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}.news-card{background:white;color:#0b1930;border-radius:16px;padding:22px;box-shadow:0 8px 24px #0002;border-top:4px solid #0891b2;overflow-wrap:anywhere}.news-card h3{font-size:18px;line-height:1.4;margin:10px 0}.news-card p{font-size:14px;color:#42566f;margin:10px 0}.news-card small{color:#52677d;font-size:12px}.news-card a{font-size:13px;color:#2563eb;font-weight:600}.news-category{font-size:11px;color:#075985;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:880px){.nav-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}header nav{flex-wrap:wrap}}
+</style>
 </head>
 <body>
 
@@ -564,6 +573,7 @@
     <div class="nav-links">
       <a href="workshop.html">Workshop</a>
       <a href="#mission" data-i18n="nav.mission">Mission</a>
+<a href="#news" data-i18n="nav.news">News</a>
       <a href="#research-areas" data-i18n="nav.areas">Research Areas</a>
       <a href="#teams" data-i18n="nav.teams">Teams</a>
       <a href="#direction" data-i18n="nav.direction">Direction</a>
@@ -603,8 +613,8 @@
         <svg class="net" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <radialGradient id="hubGrad" cx="35%" cy="30%" r="80%">
-              <stop offset="0%" stop-color="#0EA5B7"/>
-              <stop offset="100%" stop-color="#6F4CE0"/>
+              <stop offset="0%" stop-color="#0891B2"/>
+              <stop offset="100%" stop-color="#2563EB"/>
             </radialGradient>
           </defs>
           <g class="net-line">
@@ -617,7 +627,7 @@
             <line x1="300" y1="300" x2="80" y2="300"/>
             <line x1="300" y1="300" x2="144.4" y2="144.4"/>
           </g>
-          <circle cx="300" cy="300" r="220" fill="none" stroke="rgba(23,29,51,0.07)" stroke-width="1"/>
+          <circle cx="300" cy="300" r="220" fill="none" stroke="rgba(11,25,48,0.07)" stroke-width="1"/>
           <circle class="net-node hub" cx="300" cy="300" r="52"/>
           <text class="net-hub-text" x="300" y="296" text-anchor="middle">MRISE</text>
           <text class="net-hub-text" x="300" y="313" text-anchor="middle" style="font-size:10px; font-weight:500; opacity:.9">LAB</text>
@@ -653,6 +663,7 @@
     </div>
   </section>
 
+  <section id="news"><div class="wrap"><div class="section-head"><span class="eyebrow">MRISE • SCIENCE WATCH</span><h2 data-i18n="news.title">Scientific News &amp; Opportunities</h2><p data-i18n="news.intro">Recent scientific announcements and research developments.</p></div><div id="news-status" role="status"></div><div id="news-filters"></div><div id="news-feed" class="news-grid" aria-live="polite"></div></div></section>
   <!-- ================= MISSION ================= -->
   <section id="mission">
     <div class="wrap">
@@ -765,9 +776,9 @@
 html[lang="en"] .wl-en,html[lang="fr"] .wl-fr,html[lang="ar"] .wl-ar{display:inline}
 .wsx{padding:0 0 70px}
 .wsx-card{position:relative;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;overflow:hidden;text-decoration:none;color:#fff;border-radius:24px;padding:54px;
-  background:radial-gradient(circle at 90% 10%,rgba(14,165,183,.55),transparent 50%),linear-gradient(135deg,#3F27A8,#6F4CE0 55%,#0EA5B7);
-  box-shadow:0 24px 56px rgba(111,76,224,.35);transition:transform .3s,box-shadow .3s}
-.wsx-card:hover{transform:translateY(-5px);box-shadow:0 32px 66px rgba(111,76,224,.45)}
+  background:radial-gradient(circle at 90% 10%,rgba(14,165,183,.55),transparent 50%),linear-gradient(135deg,#3F27A8,#2563EB 55%,#0891B2);
+  box-shadow:0 24px 56px rgba(37,99,235,.35);transition:transform .3s,box-shadow .3s}
+.wsx-card:hover{transform:translateY(-5px);box-shadow:0 32px 66px rgba(37,99,235,.45)}
 .wsx-card::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17zM28 62v30M2 47-24 62M54 47l26 15' fill='none' stroke='white' stroke-opacity='.1' stroke-width='1.2'/%3E%3C/svg%3E")}
 .wsx-card>*{position:relative}
 .wsx-badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
@@ -781,11 +792,11 @@ html[lang="en"] .wl-en,html[lang="fr"] .wl-fr,html[lang="ar"] .wl-ar{display:inl
 .wsx-meta>span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:10px 18px;font-size:14.5px;font-weight:600}
 .wsx-btn{display:inline-flex;gap:10px;background:#fff;color:#4B2FB8;font-size:16px;font-weight:700;padding:15px 30px;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.2);transition:background .2s,color .2s}
 .wsx-card:hover .wsx-btn{background:#FFC857;color:#2A1A00}
-.wsx-date{text-align:center;background:#fff;color:#171D33;border-radius:22px;min-width:180px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.wsx-date{text-align:center;background:#fff;color:#0B1930;border-radius:22px;min-width:180px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28)}
 .wsx-date .m{display:block;background:#FFC857;color:#2A1A00;font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:.2em;font-size:16px;padding:10px}
-.wsx-date .d{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:90px;line-height:1.05;padding-top:8px;color:#6F4CE0}
+.wsx-date .d{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:90px;line-height:1.05;padding-top:8px;color:#2563EB}
 .wsx-date .y{display:block;font-size:20px;font-weight:600}
-.wsx-date .w{display:block;font-size:13px;color:#4E5872;padding:2px 0 16px;letter-spacing:.06em;text-transform:uppercase}
+.wsx-date .w{display:block;font-size:13px;color:#42566F;padding:2px 0 16px;letter-spacing:.06em;text-transform:uppercase}
 @media(max-width:820px){.wsx-card{grid-template-columns:1fr;padding:32px 24px}.wsx-date{min-width:0;display:flex;align-items:center;justify-content:center;gap:14px;border-radius:16px;padding:6px 18px}.wsx-date .m,.wsx-date .w{display:none}.wsx-date .d{font-size:52px;padding:0}}
 </style>
 
@@ -816,7 +827,8 @@ html[lang="en"] .wl-en,html[lang="fr"] .wl-fr,html[lang="ar"] .wl-ar{display:inl
   </div>
 </section>
 
-  <section id="daily-quote">
+
+<section id="daily-quote">
     <div class="wrap">
       <div class="quote-panel">
         <svg class="quote-mark"><use href="#i-quote"/></svg>
@@ -915,12 +927,13 @@ html[lang="en"] .wl-en,html[lang="fr"] .wl-fr,html[lang="ar"] .wl-ar{display:inl
 
     <!--
       VISITOR COUNTER — two options wired up below.
-      See the "visitor-counter-setup" comment near the closing </body> tag for setup steps.
+      See the "visitor-counter-setup" comment near the closing 
+</body> tag for setup steps.
     -->
     <div class="visitor-stats">
       <!-- Option 1: no-signup badge (works immediately once the site is live at a public URL) -->
       <img id="visitorBadge"
-           src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fbentouts.github.io%2FLabLMRISE.github.io%2F&label=Visitors&countColor=%236F4CE0&style=flat"
+           src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fbentouts.github.io%2FLabLMRISE.github.io%2F&label=Visitors&countColor=%232563EB&style=flat"
            alt="Visitor count badge">
 
       <!-- Option 2: live total pulled from GoatCounter (needs the free signup, see setup notes) -->
@@ -951,6 +964,16 @@ fetch('https://mrise-lab.goatcounter.com/counter/TOTAL.json')
 // ==================================================================
 const I18N = {
   en: {
+    "nav.news": "News",
+    "news.title": "Scientific News & Opportunities",
+    "news.intro": "Latest headlines from external sources. Follow the original links to verify details.",
+    "news.empty": "Live headlines unavailable. Visit the source directly.",
+    "news.cat0": "University",
+    "news.cat1": "MESRS",
+    "news.cat2": "Conferences",
+    "news.cat3": "Artificial intelligence",
+    "news.cat4": "Science & research",
+    "news.cat5": "Funding",
     "brand.sub": "UNIV. AIN TEMOUCHENT",
     "nav.mission": "Mission",
     "nav.areas": "Research Areas",
@@ -1029,6 +1052,16 @@ const I18N = {
     "quote.caption": "A new quote from science every day"
   },
   fr: {
+    "nav.news": "Actualités",
+    "news.title": "Actualités scientifiques et opportunités",
+    "news.intro": "Titres issus de sources externes. Consultez les liens originaux pour vérifier les détails.",
+    "news.empty": "Actualités indisponibles. Consultez la source directement.",
+    "news.cat0": "Université d’Aïn Témouchent",
+    "news.cat1": "MESRS",
+    "news.cat2": "Conférences",
+    "news.cat3": "Intelligence artificielle",
+    "news.cat4": "Science et recherche",
+    "news.cat5": "Financement",
     "brand.sub": "UNIV. AIN TÉMOUCHENT",
     "nav.mission": "Mission",
     "nav.areas": "Domaines de recherche",
@@ -1107,6 +1140,16 @@ const I18N = {
     "quote.caption": "Une nouvelle citation scientifique chaque jour"
   },
   ar: {
+    "nav.news": "الأخبار",
+    "news.title": "الأخبار العلمية والفرص",
+    "news.intro": "عناوين من مصادر خارجية. يرجى مراجعة الروابط الأصلية للتحقق من التفاصيل.",
+    "news.empty": "الأخبار غير متاحة. يرجى زيارة المصدر مباشرة.",
+    "news.cat0": "جامعة عين تموشنت",
+    "news.cat1": "وزارة التعليم العالي",
+    "news.cat2": "المؤتمرات",
+    "news.cat3": "الذكاء الاصطناعي",
+    "news.cat4": "العلوم والبحث",
+    "news.cat5": "تمويل البحث",
     "brand.sub": "جامعة عين تموشنت",
     "nav.mission": "الرسالة",
     "nav.areas": "مجالات البحث",
@@ -1555,5 +1598,8 @@ teams.forEach(team => {
 applyTranslations(currentLang);
 </script>
 
+<script>
+(()=>{let data={}, selected=-1;const feed=document.getElementById('news-feed'), filters=document.getElementById('news-filters'), status=document.getElementById('news-status');const labels={en:['All news','Read original','News will appear after the first successful update.','Summary not supplied by the publisher.'],fr:['Toutes les actualités','Lire la source','Les actualités apparaîtront après la première mise à jour réussie.','Résumé non fourni par la source.'],ar:['كل الأخبار','المصدر الأصلي','ستظهر الأخبار بعد أول تحديث ناجح.','لم يقدم المصدر ملخصاً.']};function render(){const lang=document.documentElement.lang||'en', t=labels[lang]||labels.en, dict=I18N[lang]||I18N.en;filters.replaceChildren();for(let i=-1;i<6;i++){const b=document.createElement('button');b.type='button';b.textContent=i===-1?t[0]:dict['news.cat'+i];b.classList.toggle('active',i===selected);b.setAttribute('aria-pressed',String(i===selected));b.onclick=()=>{selected=i;render()};filters.append(b)}const items=Object.entries(data).flatMap(([cat,arr])=>Array.isArray(arr)?arr.map(x=>({...x,cat:Number(cat)})):[]).filter(x=>selected===-1||x.cat===selected).sort((a,b)=>String(b.date).localeCompare(String(a.date)));feed.replaceChildren();status.textContent=items.length?'':t[2];for(const x of items.slice(0,30)){const card=document.createElement('article');card.className='news-card';for(const [tag,txt,cls] of [['div',dict['news.cat'+x.cat],'news-category'],['h3',x.title,''],['small',[x.source,x.date].filter(Boolean).join(' · '),''],['p',x.summary||t[3],'']]){const el=document.createElement(tag);el.textContent=txt||'';el.className=cls;card.append(el)}try{const u=new URL(x.url);if(u.protocol==='https:'){const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=t[1]+' ↗';card.append(a)}}catch(e){}feed.append(card)}}render();new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});fetch('news.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{data=x;render()}).catch(()=>{});})();
+</script>
 </body>
 </html>
