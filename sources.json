@@ -1,1 +1,51 @@
-["site:univ-temouchent.edu.dz", "site:mesrs.dz", "conference science mathematics engineering Algeria call for papers", "artificial intelligence scientific research", "science research mathematics physics biology engineering", "site:dgrsdt.dz OR research funding Algeria"]
+{
+  "schema_version": 2,
+  "sources": [
+    {
+      "id": "university", "name": "University of Aïn Témouchent",
+      "url": "https://www.univ-temouchent.edu.dz/actuality",
+      "language_url": "https://www.univ-temouchent.edu.dz/language/fr",
+      "parser": "university", "hosts": ["www.univ-temouchent.edu.dz", "univ-temouchent.edu.dz"],
+      "article_path": "/actuality/[a-f0-9]+$", "categories": ["university"], "language": "fr",
+      "max_age_days": 90, "max_items": 6, "article_details": true,
+      "include": "erasmus|bourse|mobilite|science|scientifi|recherche|research|doctor|master|informatique|intelligence|conference|colloque|workshop|atelier|منح|بحث|علمي|دكتوراه|ملتقى|ندوة|ورشة",
+      "exclude": "prestations familiales|paritaire|soumission|consultation.*fourniture|فتح الاظرفة"
+    },
+    {
+      "id": "university-events", "name": "University of Aïn Témouchent",
+      "url": "https://www.univ-temouchent.edu.dz/event",
+      "language_url": "https://www.univ-temouchent.edu.dz/language/fr",
+      "parser": "university", "hosts": ["www.univ-temouchent.edu.dz", "univ-temouchent.edu.dz"],
+      "article_path": "/event/[a-f0-9]+$", "categories": ["university", "conferences"], "language": "fr",
+      "max_age_days": 90, "max_items": 5, "article_details": true,
+      "exclude": "orthomolecul|felicitation|تهنئة"
+    },
+    {
+      "id": "fst", "name": "Faculty of Science and Technology, Aïn Témouchent",
+      "url": "https://fst.univ-temouchent.edu.dz/",
+      "parser": "university", "hosts": ["fst.univ-temouchent.edu.dz"],
+      "article_path": "/event/[a-f0-9]+$", "categories": ["university", "conferences"], "language": "ar",
+      "max_age_days": 90, "max_items": 4, "article_details": true
+    },
+    {
+      "id": "mesrs", "name": "MESRS Algeria", "url": "https://www.mesrs.dz/fr/actualites/",
+      "parser": "mesrs", "hosts": ["www.mesrs.dz", "mesrs.dz"],
+      "categories": ["mesrs"], "language": "fr", "max_age_days": 90, "max_items": 4,
+      "exclude": "sportif|theatral|theatre|fourniture|soumission"
+    },
+    {
+      "id": "mit-ai", "name": "MIT News", "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
+      "parser": "rss", "hosts": ["news.mit.edu"], "categories": ["ai", "science"],
+      "language": "en", "max_age_days": 45, "max_items": 6
+    },
+    {
+      "id": "nasa-science", "name": "NASA Science", "url": "https://science.nasa.gov/blogs/science-news/feed/",
+      "parser": "rss", "hosts": ["science.nasa.gov", "www.nasa.gov"], "categories": ["science"],
+      "language": "en", "max_age_days": 60, "max_items": 6
+    },
+    {
+      "id": "unesco", "name": "UNESCO", "url": "https://www.unesco.org/en/events",
+      "parser": "curated", "categories": ["ai", "conferences"], "language": "en"
+    }
+  ]
+}

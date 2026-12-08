@@ -1,108 +1,78 @@
-# MRISE Lab — Site web
+# LMRiSE website — GitHub Pages setup
 
-Site vitrine du **Laboratory for Multidisciplinary Research and Innovation in Sciences and Engineering (MRISE Lab)**, Université Belhadj Bouchaib de Ain Temouchent.
+This package updates the existing [bentouts/LabLMRISE.github.io repository](https://github.com/bentouts/LabLMRISE.github.io). It includes the redesigned website, photographs and illustrations, news summaries, working category filters, and a scheduled news updater.
 
-## Contenu
-- `index.html` — page unique (HTML/CSS/JS, sans framework)
-- `assets/logo.png` — logo du laboratoire
+The public website changes **after you upload the files and GitHub Pages completes a successful deployment**. You can open `index.html` on your computer to review the included news edition first.
 
-## Publier sur GitHub Pages
-1. Crée un nouveau dépôt GitHub (par ex. `mrise-lab`).
-2. Mets ces deux fichiers (`index.html` et le dossier `assets/`) à la racine du dépôt.
-3. Sur GitHub : **Settings → Pages → Branch: main → dossier `/root`** puis **Save**.
-4. Ton site sera en ligne à `https://<ton-utilisateur>.github.io/mrise-lab/` après 1–2 minutes.
+## 1. Upload the website
 
-## Modifier le contenu
-- Textes des missions : section `<section id="mission">`.
-- Équipes : tableau JavaScript `teams` en bas du fichier `index.html` (facile à éditer : nom, chef d'équipe, membres, acronyme, lien).
-- Coordonnées et carte : section `<section id="contact">`.
-- Couleurs / typographie : variables CSS en haut du fichier (`:root { ... }`).
+1. Extract the downloaded ZIP on your computer.
+2. Open the repository above, select the **main** branch, and stay at the top-level file list.
+3. Choose **Add file → Upload files**. Upload the **contents** of the extracted website folder, replacing matching existing files. `index.html` must appear directly at the repository root, beside `news.json`. Upload the extracted files rather than the ZIP; avoid an extra `lmri-se-site/` or package-name folder inside the repository.
+4. Commit the changes to **main**. Upload the complete package so the page, scripts, news data and pictures stay in sync.
 
-Aucune dépendance externe hormis les polices Google Fonts (Space Grotesk, Inter, IBM Plex Mono), chargées via CDN.
+Keep these files and folders in the repository:
 
-## Visitor counter setup
+| File or folder | Purpose |
+| --- | --- |
+| `index.html` | Homepage |
+| `assets/` | All styles, scripts, logos, photographs and illustrations |
+| `workshop.html`, `credits.html` | Workshop page and image credits |
+| `news.json`, `news-data.js` | Matching generated news editions; both are required |
+| `news-manual.json` | Editable, verified news and translations |
+| `sources.json`, `update_news.py` | Official source configuration and updater |
+| `tests/` | Checks required before publication |
+| `.github/workflows/news.yml` | Scheduled refresh and GitHub Pages deployment |
+| `sources-notes.md` | Editorial source and date notes |
 
-The site has two visitor-count options wired in (footer, and in the `<script>` block near the closing `</body>` tag). Both are optional — the site works fine with neither configured.
+### If the uploader misses the hidden `.github` folder
 
-### Option 1 — Quick badge (no signup)
-Uses [visitorbadge.io](https://visitorbadge.io), free, no account needed. It counts a hit per unique page load for the exact URL you give it.
+At the repository root, choose **Add file → Create new file**. Enter this complete filename:
 
-1. Publish the site to GitHub Pages first (see above), so you have a final live URL, e.g. `https://yourname.github.io/mrise-lab/`.
-2. In `index.html`, find this line in the footer:
-   ```html
-   <img id="visitorBadge" src="https://api.visitorbadge.io/api/visitors?path=REPLACE_WITH_YOUR_LIVE_SITE_URL&label=Visitors&countColor=%236F4CE0&style=flat" ...>
-   ```
-3. Replace `REPLACE_WITH_YOUR_LIVE_SITE_URL` with your URL-encoded live site URL, e.g. `path=https%3A%2F%2Fyourname.github.io%2Fmrise-lab%2F`.
-
-That's it — the badge updates automatically on every visit, no dashboard, just the number.
-
-### Option 2 — GoatCounter (free account, real dashboard + live total on page)
-[GoatCounter](https://www.goatcounter.com) is a free, privacy-friendly analytics tool (no cookies, GDPR-friendly) with a public dashboard showing visits over time, referrers, pages, etc.
-
-1. Go to https://www.goatcounter.com/signup and create a free account — pick a site **code** (e.g. `mrise-lab`), giving you `mrise-lab.goatcounter.com`.
-2. In `index.html`, find and replace **both** occurrences of `YOUR-CODE` with your chosen code:
-   - The tracking script (just before `</body>`):
-     ```html
-     <script data-goatcounter="https://YOUR-CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-     ```
-   - The live-total fetch inside the main `<script>` block:
-     ```js
-     fetch('https://YOUR-CODE.goatcounter.com/counter/TOTAL.json')
-     ```
-3. In your GoatCounter site settings, make sure **"Public"** is enabled if you want the total-visits number to show on the page itself (otherwise only you can see stats on the dashboard, and the on-page number stays hidden).
-4. View full analytics anytime at `https://mrise-lab.goatcounter.com` (or whatever code you chose).
-
-Both options can run at the same time — the badge gives an instant visual counter, GoatCounter gives you the full picture.
-
-## Adding real team & member photos later
-
-Right now every team card shows a themed gradient banner (with a subject icon) and every member shows a colored initials avatar. These are placeholders — swapping in real photos takes no code changes, just editing the `teams` array inside `index.html`'s `<script>` block.
-
-### Team banner photo
-Add a `photo` field to any team object, pointing to an image file (recommended: land it in `assets/teams/team-N.jpg`, wide format, ~1200×400px works well):
-```js
-{
-  n: 1,
-  icon: "flask",
-  photo: "assets/teams/team-1.jpg",   // <-- add this line
-  acro: "",
-  title: "Chemical and Biological Studies on Nanomaterials Composites",
-  ...
-}
+```text
+.github/workflows/news.yml
 ```
-If `photo` is absent, the gradient + icon placeholder shows automatically — no need to touch anything else.
 
-### Member photo
-Add a `photo` key inside that member's existing profile object (4th array item), or create one if it doesn't exist yet:
-```js
-["Soufiane Bentout", "FST, University of Ain Temouchent", "chef", "chef", {
-  photo: "assets/people/soufiane-bentout.jpg",   // <-- add this line
-  orcid: "https://orcid.org/0000-0002-3699-7346",
-  scholar: "https://scholar.google.com/citations?user=mfAJBVcAAAAJ",
-  researchgate: "https://www.researchgate.net/profile/Soufiane-Bentout"
-}],
+Open the package’s `.github/workflows/news.yml` in a text editor, copy its complete contents, paste them into GitHub, and commit to **main**. Enable “show hidden files” in your computer’s file manager if needed. If this file already exists on GitHub, open it and use **Edit** to replace its contents with the supplied version. Preserve the indentation.
+
+## 2. Enable publication and run it once
+
+1. In the repository, open **Settings → Pages**. Under **Build and deployment → Source**, select **GitHub Actions**. The included workflow handles publication.
+2. Open **Actions → Update and publish scientific news → Run workflow**. Select **main**, then click **Run workflow**. This package runs on the repository’s default branch, which should be `main`.
+3. Wait for the run and its **Deploy website** step to succeed. Open the website address shown by the deployment or **Settings → Pages**. Reload that public page to see the changes.
+
+## 3. How news updates work
+
+The workflow checks news after a push to `main`, when run manually, and every six hours. The supplied schedule is approximately **01:23, 07:23, 13:23 and 19:23 Algeria time** (`23 */6 * * *` in UTC). GitHub can delay scheduled runs.
+
+The updater reads official university and faculty pages, MESRS announcements, MIT News and NASA Science feeds. UNESCO items are selected editorially. It produces `news.json` and `news-data.js`, saves them to the repository, then deploys the public website. It requires **no API key or third-party news proxy**.
+
+If one publisher is unavailable, its previously saved records remain available. If every automatic source fails, the workflow reports failure and leaves the existing public deployment available. The website also keeps its bundled news edition if a browser refresh cannot load `news.json`.
+
+Publication dates, event dates, deadlines and source-check times are separate. Dates and times are displayed in **Africa/Algiers**. A new source check does not change an article’s original publication date. New articles appear when publishers release them and a refresh succeeds.
+
+### Add or correct a news item
+
+Edit `news-manual.json` using GitHub’s pencil button. Follow an existing entry: give it a unique `id`, official source URL, accurate dates, and English/French/Arabic titles and summaries. Use `"funding"` in `categories` for a scholarship or funding opportunity. Keep an unknown publication date as `null`.
+
+Commit the edit to `main`; the workflow merges it into the displayed news. Edit the manual file for lasting changes, because the updater regenerates `news.json` and `news-data.js`. Source definitions are in `sources.json`.
+
+## If Funding is empty or the website still looks old
+
+1. **Check the uploaded files.** Confirm `index.html`, both news files, `assets/`, the workflow and the other required files are at the paths listed above. Missing data/scripts or a nested upload can leave the old page or empty categories visible.
+2. **Check publication.** In **Actions**, open the latest run for your uploaded commit. Confirm **Deploy website** succeeded and Pages uses **GitHub Actions**. A failed refresh or deployment is shown in the run’s log and source-status summary; fix the reported issue, then run the workflow again.
+3. **Check the browser.** Open the deployment’s website link, clear the news search, and select **Funding**. Reload the page; if it still shows the old edition, try a private window or clear the site’s cached files. The included edition contains a verified Subotica student-mobility notice, with its actual deadline displayed.
+
+## Optional local checks
+
+From this folder, with Python 3 installed:
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 update_news.py
+python3 update_news.py --stage _site
 ```
-Square photos (e.g. 200×200px) work best — they're cropped into a circle automatically. If no `photo` is given, the colored initials avatar shows instead.
 
-Create `assets/teams/` and `assets/people/` folders in the repo to hold these images once you have them.
+The first command checks the updater, the second retrieves news, and the third prepares the public files. GitHub performs these steps for you after setup.
 
-## AI-generated images — where they go
-
-The site is now wired to automatically pick up images the moment you add them — no code edits needed. If a file is missing, the current placeholder (icon or gradient) just stays as-is, so nothing breaks in the meantime.
-
-Color palette to reference in your prompts, so images blend with the site: **violet `#6F4CE0`**, **teal/cyan `#0EA5B7`**, **amber `#C97F12`**, on light backgrounds (`#F6F7FB` / white). Clean, modern, editorial/scientific illustration style works best — avoid busy or dark backgrounds since these sit on a light page.
-
-| Slot | File path | Size / ratio | Suggested prompt direction |
-|---|---|---|---|
-| Hero background | `assets/hero-illustration.jpg` | 1600×900 (wide), fades out toward the bottom automatically | Abstract, subtle — molecular/network patterns, soft gradients in violet/teal, low detail so it doesn't compete with the text on top |
-| Research area — Chemistry | `assets/areas/chemistry.jpg` | 400×400 (square) | Nanomaterials / lab glassware, minimal, violet-teal palette |
-| Research area — Physics | `assets/areas/physics.jpg` | 400×400 (square) | Atomic/particle motif, materials science |
-| Research area — Biology | `assets/areas/biology.jpg` | 400×400 (square) | DNA helix / biomathematics, organic curves |
-| Research area — AI | `assets/areas/ai.jpg` | 400×400 (square) | Circuits, neural network, data visualization |
-| Research area — Engineering | `assets/areas/engineering.jpg` | 400×400 (square) | Gears, systems, structural/industrial motif |
-| Team banners (8, optional) | `assets/teams/team-1.jpg` … `team-8.jpg` | 1200×400 (wide) | One per team, themed to that team's research focus |
-| Director portrait | `assets/director-lamia-bennabi.jpg` | 800×800 (square) | Professional portrait style, or a themed illustration if a real photo isn't available |
-
-Team banners also need one line added per team in the `teams` array (see the section above) — every other slot in this table works automatically just by uploading the file with the exact name and path shown.
-
-Once you have the images, upload them to me and I'll place them directly in the site for you.
+GitHub help: [Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [creating a file and folders](https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files), [running a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), and [scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).

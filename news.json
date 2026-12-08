@@ -1,113 +1,628 @@
 {
-  "0": [
+  "schema_version": 2,
+  "generated_at": "2026-12-08T19:55:50Z",
+  "last_success_at": "2026-12-08T19:55:50Z",
+  "sources": [
     {
-      "title": "Browsing Master Sciences Economiques ,de Gestion et Sciences Commerciales by Author \"احمد عيسى وليد\" - Université d'ain témouchent de belhadj bouchaib",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTEJweGNfLTNHOGswWGZyVkdpd3dpR0V1S0hTQ1Z1VXNTcE1YdUVsOFYxLURPT1BvaDRMZDNubUdNYUk2aDU0SXIwaVB1UGEtMEQ2VFdaeHMwc01XYk41Y2R3dGhpNkE3Nk81MjZ5WVlxWE1yMWJnWEtqdlpJeTRwXy0xV084dWIwbnNSYW9Pb3ltWkVvc1QyTGtmTjBudmI1eHplTEVXNzAxT2NlanpzZ3UyRU1nWF9KWGVuU19mNkpxRTFORFdKeXpGV1IzdEhBc25saXAzT2N2cVUwYlduWC1XVG5idHVFNXlJRER2TkJWc3lxZkFnb3ZDNDNRQy1BeThOUmduX05qeWM?oc=5",
-      "source": "Université d'ain témouchent de belhadj bouchaib",
-      "date": "2026-12-05",
-      "summary": ""
+      "id": "university",
+      "name": "University of Aïn Témouchent",
+      "url": "https://www.univ-temouchent.edu.dz/actuality",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 6
     },
     {
-      "title": "Browsing génie Mécanique by Subject \"Artificial Neural Network (ANN)\" - Université d'ain témouchent de belhadj bouchaib",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRWtlVGFCaHBqWTZTWmlGUzVJeFltNmV4YU1ITHg5Y0c0dno2eHNOVHBBZmNyeXhiQzR5WUNXaDFyaUg0bkxPOXRxZmpCX2JJLW5VdlBIUGl3bkppWlBPQi1ZYTRYd1dXbE9rT21RSG00X1BJYWd3Z2IycXpYczZlRnJaREpqbHVQV0xlV3psZnZFajFtenlmN1pnaTZQUDY5V3J6VDUzQnNKTnd4X2xnM1FQVmltVUl3OHhUd2tCOHZqMlN5RjZGY1BQWnpqUmdZcnpBWkFB?oc=5",
-      "source": "Université d'ain témouchent de belhadj bouchaib",
-      "date": "2026-12-05",
-      "summary": ""
+      "id": "university-events",
+      "name": "University of Aïn Témouchent",
+      "url": "https://www.univ-temouchent.edu.dz/event",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 4
     },
     {
-      "title": "Browsing Master Langue et Littèrature Arabes by Subject \"Abu al Qassim Saadallah\" - Université d'ain témouchent de belhadj bouchaib",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZnQ2S1dYemFhNDZHMjlRVm1sa3paN0Z3YkVDS1FhSl9lVUhXdnBqWURKZjdpb0pjUlBCcks5LUtSeEdFMm9aZ0Z3cUREYmlGUFBTWW1mV0FaTG5BdUVJemhCQzR6dGdRTHRKazc2NTkyd0gtQlJ1a2NDMzhiSkJ5N2N4aE5kbFhIeU41bDRnVkJNMTFmZEgzWGdvRUZ0a0VzTWg4a3BFbW1iWmhUNG5vVXQyS2pvUGtwQ2w3VUtWbVNVQVdjLXRId1JqZw?oc=5",
-      "source": "Université d'ain témouchent de belhadj bouchaib",
-      "date": "2026-12-06",
-      "summary": ""
+      "id": "fst",
+      "name": "Faculty of Science and Technology, Aïn Témouchent",
+      "url": "https://fst.univ-temouchent.edu.dz/",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 1
     },
     {
-      "title": "Analyse thermique des facteurs influant sur le rendement des dissipateurs - Université d'ain témouchent de belhadj bouchaib",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNS1Kd1huTnFfV3ZUeDBSQS1sNkk3SEhCakdKUXNPckxkZEFweEJXZGtnczgyUVJDNzhLUGRuQ3RSV0gzaG03djAySkl1ME1DQ3VUQTlOR205WnNhTTZUQi1CeUo4c0IwVE15SlQzV0JhbnhwVS14TUlkZWZ2cmdfdFFFOUg1M2M?oc=5",
-      "source": "Université d'ain témouchent de belhadj bouchaib",
-      "date": "2026-12-05",
-      "summary": ""
+      "id": "mesrs",
+      "name": "MESRS Algeria",
+      "url": "https://www.mesrs.dz/fr/actualites/",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 4
     },
     {
-      "title": "Réalisation d'une application mobile de mesure de fréquence cardiaque en temps réel sous Android - Université d'ain témouchent de belhadj bouchaib",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53TGg4WDdNUVZCeWVob09OeVloMGozQTc0ODlIRGJlTG5PR05HRlBIdmI0RW53RjBXSE9oRkJyV3FaXzZTNms4RW1XRXhnNmlfRzVBT1RlUS1vdzVUbTVCQk1rcWZteDRLc3NN?oc=5",
-      "source": "Université d'ain témouchent de belhadj bouchaib",
-      "date": "2026-12-03",
-      "summary": ""
+      "id": "mit-ai",
+      "name": "MIT News",
+      "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "nasa-science",
+      "name": "NASA Science",
+      "url": "https://science.nasa.gov/blogs/science-news/feed/",
+      "last_success_at": "2026-12-08T19:55:50Z",
+      "last_checked": "2026-12-08T19:55:50Z",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "unesco",
+      "name": "UNESCO",
+      "url": "https://www.unesco.org/en/events",
+      "last_success_at": null,
+      "status": "curated",
+      "last_checked": null
     }
   ],
-  "1": [
+  "items": [
     {
-      "title": "http://progres.mesrs.dz/webgrh - mesrs.dz",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzFMcmxoS0VNUzN2bHZkd0E4bk5jeElQXzYtU1VGZHd0ei1zTmZmTV9sMnNEMGVZejZQNVMxV1JMTWF2Tl9qWHpUSEt6QU1XWDdVcWJuRm04V240X0tKOUFnaGdfM1UxUWRRZV95enFuMjRtcDM4OEk1em1pLUNjd2NlY05oSThBYktYSlJ5dEZDcGlkS3RDeHNDV0VWUE1nVHc?oc=5",
-      "source": "mesrs.dz",
-      "date": "2026-12-03",
-      "summary": ""
+      "id": "nasa-congo-fire-dec2026",
+      "title": {
+        "en": "Satellite observations help investigate fire risks in the Congo Basin",
+        "fr": "Les satellites au service de l’étude des incendies dans le bassin du Congo",
+        "ar": "رصد الأقمار الصناعية يدعم دراسة مخاطر الحرائق في حوض الكونغو"
+      },
+      "summary": {
+        "en": "A NASA-supported study examines how agricultural burning, forest clearing and changing climate conditions could affect fire risk in the Congo Basin. Researchers discuss combining satellite measurements with field observations and local knowledge to better monitor threats to these carbon-rich tropical forests.",
+        "fr": "Une étude soutenue par la NASA examine l’effet des brûlis agricoles, du défrichement et du climat sur les risques d’incendie dans le bassin du Congo. Elle propose de combiner observations satellitaires, mesures de terrain et connaissances locales pour mieux surveiller ces forêts tropicales riches en carbone.",
+        "ar": "تبحث دراسة بدعم من ناسا تأثير الحرق الزراعي وإزالة الغابات وتغير المناخ في مخاطر الحرائق بحوض الكونغو. ويناقش الباحثون الجمع بين قياسات الأقمار الصناعية والرصد الميداني والمعارف المحلية لتحسين متابعة الأخطار التي تهدد هذه الغابات الاستوائية الغنية بالكربون."
+      },
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-12-08",
+      "categories": [
+        "science"
+      ],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
     },
     {
-      "title": "décembre 3, 2026 – Ministère de enseignement supérieur et de la recherche scientifique - mesrs.dz",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyR0tLQXVvOXJKNUhfaGFkSDdSQnIxUFlQWmRzbjVDRmhHZkxqaEY2MUNwMXJuSzF6TkEyNFVSeW5tOF9Ra2F3WTdwSQ?oc=5",
-      "source": "mesrs.dz",
-      "date": "2026-12-03",
-      "summary": ""
+      "id": "mit-ai-scientists-dec2026",
+      "title": {
+        "en": "What changes for scientists as AI becomes more capable?",
+        "fr": "Quel rôle pour les scientifiques face aux progrès de l’IA ?",
+        "ar": "كيف يتغير دور العلماء مع تطور قدرات الذكاء الاصطناعي؟"
+      },
+      "summary": {
+        "en": "At an MIT discussion, Demis Hassabis and Sally Kornbluth examined AI’s implications for scientific discovery and the role of universities. Their conversation addressed research opportunities alongside the challenges created by rapid commercial deployment, competition and responsible development.",
+        "fr": "Lors d’un échange au MIT, Demis Hassabis et Sally Kornbluth ont examiné les effets de l’IA sur la découverte scientifique et le rôle des universités. La discussion a abordé les possibilités de recherche ainsi que les enjeux de concurrence, de diffusion commerciale rapide et de développement responsable.",
+        "ar": "ناقش ديميس هاسابيس وسالي كورنبلوث في معهد MIT أثر الذكاء الاصطناعي في الاكتشاف العلمي ودور الجامعات. وتناول الحوار فرص البحث، إلى جانب التحديات المرتبطة بالتسويق السريع للتقنيات والمنافسة وضرورة التطوير المسؤول."
+      },
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-07",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
     },
     {
-      "title": "Minister of Higher Education and Scientific Research and Director of the Oxford Centre for Islamic Studies Discuss Ways to Activate the Emir Abdelkader Chair – Ministry of Higher Education and Scientific Research - mesrs.dz",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOYVBNQ3h3aXdZenlONFhuSmZfempHUTBfdzdWRzNyQzFIa1pNck1PZTBZVHlDU2Zpel9aR25RSEdvTU44eGlmZUdMY3lUVU9YQTBmV25Nbzg3dTl2WmhwcGEySEdpb29tRHJRa1d0X3hSRzFUTVUzaVBBNXdKQlNubXF1cEdnLUU0NGJUNEYwWGJuNlk3djQxeE9COVNWcFc0UThWLUZub3RwdDV2WTJ6S1Yxci1EUE1SdF80NmV3UE1qOTBHQmlBNGItRm52WFZqNm9aOEFLT0lYTGtvUmkxSFR6OVlpcmhkSHBCaXdrNnN1S0tCTTV4UjJPMHRmUG5YREFic0gyVm1vanBjamRpaFJXZGM0aHZzTlE?oc=5",
-      "source": "mesrs.dz",
-      "date": "2026-11-29",
-      "summary": ""
+      "id": "uat-subotica-2026",
+      "title": {
+        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
+        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
+        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
+      },
+      "summary": {
+        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
+        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
+        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
+      "aliases": [
+        "https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"
+      ],
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-12-03",
+      "categories": [
+        "funding",
+        "university"
+      ],
+      "language": "ar",
+      "deadline": "2026-12-10T23:00:00+01:00",
+      "source_checked_at": "2026-12-08",
+      "curated": true
     },
     {
-      "title": "Minister’s Meetings – Ministry of Higher Education and Scientific Research - mesrs.dz",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GdHFsTms3R1JfeXh3bThBLXFieERMek42c1NwMl9odUZXZHNzbnNFSEhlZnExQkNGRDVQRzQyRUZLbDhnR0x3Ul9IaF9zVi1vbXRrbVdVWTJ1UGZZSldNNlphUnQ?oc=5",
-      "source": "mesrs.dz",
-      "date": "2026-11-30",
-      "summary": ""
+      "id": "mesrs-habilitation-dec2026",
+      "title": {
+        "en": "MESRS announces the tenth habilitation application session",
+        "fr": "MESRS : ouverture de la dixième session d’habilitation universitaire",
+        "ar": "وزارة التعليم العالي تعلن الدورة العاشرة للتأهيل الجامعي"
+      },
+      "summary": {
+        "en": "The ministry has announced a new habilitation application session for eligible candidates. Applications must be submitted through the PROGRES platform from 9 to 31 December 2026. The official announcement provides the eligibility references and the session calendar.",
+        "fr": "Le ministère annonce une nouvelle session d’habilitation universitaire pour les candidats remplissant les conditions requises. Les candidatures sont à déposer sur la plateforme PROGRES du 9 au 31 décembre 2026. L’annonce officielle précise les références réglementaires et le calendrier de la session.",
+        "ar": "أعلنت الوزارة عن دورة جديدة للتأهيل الجامعي لفائدة المترشحين المستوفين للشروط. تُودَع الملفات عبر منصة PROGRES من 9 إلى 31 ديسمبر 2026. يتضمن الإعلان الرسمي المراجع التنظيمية المتعلقة بشروط الترشح ورزنامة الدورة."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/organisation-de-la-cinquieme-5-eme-session-en-vue-de-lobtention-de-lhabilitation-universitaire-2",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "deadline": "2026-12-31",
+      "source_checked_at": "2026-12-08",
+      "curated": true
     },
     {
-      "title": "The University of Blida 1 strengthens its presence in the field of advanced technologies as its company, “Aurospace TSDP”, obtains accreditation to train specialists in unmanned aerial systems (UAS) – Ministry of Higher Education and Scientific Research - mesrs.dz",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNdm9abnJZQjI2WWhGTVUwbFlJMWFaVlFiVTJ2aWxwSDlkSlJiUkY1VjBOU21tMGFjanhqZTVfQ1hkMkFwVnFDUE9fQ09OdFhVWVp6Y01YUnB5cUJRQzhaejA3cV9Wb1V3NFlvbEszeXhlRDRiN0NsLVM5cC1MbU9TQTlUT1lnc2hxNHRSeEVHUENzU0ozaHZxX05MMlNqSXIwV24tclZrbDkwbXNaSFBfc2hPdWZIOEp1RXBCOTdUZmRWQU1lSXdJNFc1UDJRVW1vOXhlaVlOU0hIbXpXb0plejlCQVBEQ3EzQkRoMnlFNnVZYnJIS2Vpb0ZjeTAxcnBxSF9kcnpMUG5vYVRuTmtMU3V5MERXdUdrVFNMNzd0azB4dlA4d1BLUy1tNU54am5MbVpOX2g2T08?oc=5",
-      "source": "mesrs.dz",
-      "date": "2026-11-23",
-      "summary": ""
-    }
-  ],
-  "3": [
-    {
-      "title": "Intelligence artificielle et science des données : deux jeunes chercheurs internationaux rejoignent l’Institut du Cerveau - Institut du Cerveau",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQmE0NVJpM2VwSi1PY1RDeVJyTjNtc1lxM0ZtS09BTkF0TUVUNWozVnZKZTFGVGdVcjZaSnJqem9zZ1hkNjRCWnBhaDJYRUZvZnVzcUkyRDhXOENKSmJSOGpOalhRZVdQWlAxVjFzUngwMWtZeDBEcHUyYjJSU3BpUzJFdllBVjVBdi0xamFuYjVLZ1ozb0lyZ2ExZUVvdVJPS2JucFR2M2UzZm1GTjBTdEIzNFRaQ2JIYjRuOU9UY0FhWHNZTnFVN3d5Y2VDWlFGM043TjRwYnB1cmwwaHRjS3dxS0l0SVE?oc=5",
-      "source": "Institut du Cerveau",
-      "date": "2026-11-19",
-      "summary": ""
+      "id": "1289f73b2967355e",
+      "title": "Ouverture de la 55 session de la commission universitaire nationale",
+      "summary": "annonce de l’ouverture de",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-53-session-de-la-commission-universitaire-nationale",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
     },
     {
-      "title": "Version française En Tunisie, l’UNESCO accompagne les institutions publiques vers une intelligence artificielle plus éthique - UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdFdDbEdjTTEzWlJyYnI4bU5iSGpFLXdRbVlmOVhNMkxJcEJmLWJaWTZvWE5YZnZQZDlpamgwX2ZDb2tDNHRvTHZjb3JFVTF3TWpjc1VCdHpfcnI4S0xYY1NneXp5UzJjN29ZdFQ4OUVRRTZEdjdtOHE1dDRTMnNZM1FUMkZpTDFyYXJiTkJSb2VaUFBWSi1QVm9tTFVYbGd3aDdZb1I3a0s1Q3pYa3ZOQllCcG92VG84Ylo1ZG1aLTY1UG9MZVc2VWM5ckI1VGtfREtvUkM0RHA?oc=5",
+      "id": "12d55e7e931a1f39",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-03",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "5d9050077246ddf6",
+      "title": "Seeing the future with enterprise AI",
+      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-03",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "lmrise-workshop-dec2026",
+      "title": {
+        "en": "LMRiSE workshop: materials, polymers and formulations",
+        "fr": "Atelier LMRiSE : matériaux, polymères et formulations",
+        "ar": "ورشة مخبر LMRiSE: المواد والبوليمرات والتركيبات"
+      },
+      "summary": {
+        "en": "The announced programme for LMRiSE’s second scientific workshop focused on materials and polymer applications in health, industry and the environment. It combined specialist talks and practical sessions, covering drug-delivery materials, renewable hydrogen and formulations based on natural substances.",
+        "fr": "Le programme annoncé du deuxième atelier scientifique du LMRiSE portait sur les matériaux et les polymères pour la santé, l’industrie et l’environnement. Il associait conférences et travaux pratiques, abordant la délivrance de médicaments, l’hydrogène renouvelable et les formulations à base de substances naturelles.",
+        "ar": "تناول البرنامج المعلن للورشة العلمية الثانية لمخبر LMRiSE تطبيقات المواد والبوليمرات في الصحة والصناعة والبيئة. وجمع بين المحاضرات المتخصصة والورشات التطبيقية، متطرقاً إلى أنظمة إيصال الأدوية والهيدروجين المتجدد والتركيبات القائمة على المواد الطبيعية."
+      },
+      "url": "https://fst.univ-temouchent.edu.dz/event/6b1001b5f3448",
+      "internal_url": "workshop.html",
+      "source": "Faculty of Science and Technology, Aïn Témouchent",
+      "source_id": "fst",
+      "published_at": "2026-12-02",
+      "categories": [
+        "university",
+        "conferences",
+        "science"
+      ],
+      "language": "ar",
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-03",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "c7acd140747c0b9d",
+      "title": "NASA-Funded Study Finds Signs of Earth’s Oxygen History in Proteins",
+      "summary": "Over billions of years, Earth’s changing atmosphere may have left clues in the proteins of organisms alive today",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-12-02",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "h2skillsmed-jan2027",
+      "title": {
+        "en": "Green hydrogen: universities and industry meet in Mostaganem",
+        "fr": "Hydrogène vert : rencontre université–industrie à Mostaganem",
+        "ar": "الهيدروجين الأخضر: لقاء بين الجامعة والصناعة في مستغانم"
+      },
+      "summary": {
+        "en": "The Erasmus+ H2skillsMED project will bring universities, industry and public institutions together for a two-day workshop on green-hydrogen skills and cooperation. Abdelhamid Ibn Badis University in Mostaganem will host the event, which focuses on developing the Mediterranean hydrogen sector.",
+        "fr": "Le projet Erasmus+ H2skillsMED réunira universités, industriels et institutions publiques autour des compétences et de la coopération dans l’hydrogène vert. L’atelier de deux jours se tiendra à l’université Abdelhamid Ibn Badis de Mostaganem et portera sur le développement de la filière en Méditerranée.",
+        "ar": "يجمع مشروع إيراسموس+ H2skillsMED الجامعات والقطاع الصناعي والمؤسسات العمومية في ورشة حول مهارات الهيدروجين الأخضر والتعاون. تستضيف جامعة عبد الحميد بن باديس بمستغانم اللقاء على مدار يومين، لدعم تطوير قطاع الهيدروجين الأخضر في منطقة البحر الأبيض المتوسط."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/event/6b0e7b5c4deaf",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-12-01",
+      "categories": [
+        "university",
+        "conferences",
+        "science"
+      ],
+      "language": "ar",
+      "event_start": "2027-01-19",
+      "event_end": "2027-01-20",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "613560cffec55174",
+      "title": "Children, AI, and chatbots",
+      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-01",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "1fa1935d31dccbd0",
+      "title": "A new form of memory helps robots learn complex skills",
+      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-01",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "b38afe7441a14290",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-11-30",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "uat-blockchain-dec2026",
+      "title": {
+        "en": "Blockchain workshop: from fundamentals to a first smart contract",
+        "fr": "Atelier blockchain : des fondamentaux au premier contrat intelligent",
+        "ar": "ورشة البلوكشين: من الأساسيات إلى أول عقد ذكي"
+      },
+      "summary": {
+        "en": "The Mathematics and Computer Science Department will host a workshop led by Dr Noureddine Lasla of ENSIA. The programme combines blockchain fundamentals with practical development of a voting smart contract in Solidity. The practical session targets the specified Master’s and doctoral students, who should bring a laptop.",
+        "fr": "Le département de mathématiques et d’informatique organise un atelier animé par le Dr Noureddine Lasla de l’ENSIA. Au programme : principes de la blockchain et réalisation d’un contrat de vote en Solidity. La séance pratique concerne les étudiants de master et doctorants indiqués dans l’annonce, avec ordinateur portable.",
+        "ar": "ينظم قسم الرياضيات والإعلام الآلي ورشة يؤطرها الدكتور نور الدين العسلة من المدرسة الوطنية العليا للذكاء الاصطناعي. يتناول البرنامج أساسيات البلوكشين وإنشاء عقد ذكي للتصويت بلغة Solidity. تستهدف الحصة التطبيقية طلبة الماستر والدكتوراه المعنيين في الإعلان، مع ضرورة إحضار حاسوب محمول."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/event/6b068bf32ff69",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-11-25",
+      "categories": [
+        "university",
+        "conferences",
+        "science"
+      ],
+      "language": "ar",
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-16",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mit-chaos-boundedness-2026",
+      "title": {
+        "en": "AI models of chaotic systems with boundedness guarantees",
+        "fr": "Des modèles d’IA pour les systèmes chaotiques avec garanties de bornitude",
+        "ar": "نماذج ذكاء اصطناعي للأنظمة الفوضوية بضمانات لبقاء المسارات محدودة"
+      },
+      "summary": {
+        "en": "MIT researchers describe a method that constrains learned models of chaotic dynamics using an energy-like function and a projection layer. It aims to preserve complex behaviour while preventing simulated trajectories from growing without bound, with potential applications to climate and fluid systems.",
+        "fr": "Des chercheurs du MIT proposent de contraindre les modèles appris de dynamiques chaotiques au moyen d’une fonction de type énergie et d’une couche de projection. L’approche préserve des comportements complexes tout en empêchant la croissance illimitée des trajectoires simulées, avec des applications possibles au climat et aux fluides.",
+        "ar": "يقترح باحثون من MIT طريقة لتقييد النماذج المتعلَّمة للديناميكيات الفوضوية باستخدام دالة شبيهة بالطاقة وطبقة إسقاط. تهدف الطريقة إلى الحفاظ على السلوك المعقد مع منع النمو غير المحدود للمسارات المحاكاة، مع تطبيقات محتملة في المناخ وديناميكيات الموائع."
+      },
+      "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-11-20",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "79d0fcbd9adbdb9a",
+      "title": "NASA Scientists Find Clues to Ancient Ice Beyond Neptune",
+      "summary": "A new NASA study of space dust particles traced to the Kuiper Belt provides the strongest evidence yet for an ancient reservoir of ice…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/11/18/nasa-scientists-find-clues-to-ancient-ice-beyond-neptune",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-11-18",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "3a1cfb40555b8d7d",
+      "title": "NASA Researchers Create 3D Maps of California to Assess Wildfire Risk",
+      "summary": "NASA researchers have produced detailed 3D topography maps for all of California, down to the scale of a single tree",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/11/18/california-wildfire-risk-3d-maps",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-11-18",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "9bde4a8646205a82",
+      "title": "NASA’s Terra Mission to End",
+      "summary": "After 27 years of providing insights into Earth’s interconnected atmosphere, lands, oceans, and biology, NASA’s Terra satellite will stop collecting science data on Dec…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-11-17",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "ff3135f6d8620275",
+      "title": "Semaine internationale de l'entrepreneuriat",
+      "summary": "Semaine internationale de l'entrepreneuriat à l'université Ain Temouchent. Lundi 16 novembre 2026 à 09h 30mn à la salle de confèrences Hachi Youcef",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/event/6af95f8b3ebaa",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-11-15",
+      "categories": [
+        "university",
+        "conferences"
+      ],
+      "language": "fr",
+      "event_start": "2026-11-16"
+    },
+    {
+      "id": "015a922166f538b7",
+      "title": "Bourses de mobilité Erasmus+ -Academy of Technical Applied Studies – Polytechnics (Serbie)",
+      "summary": "L’Université d’Aïn Témouchent a le plaisir de vous informer que l’appel à candidatures 2026/2027 destiné aux étudiants souhaitant effectuer une mobilité à l’ Academy…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6af2cf75c150e",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-10",
+      "categories": [
+        "university",
+        "funding"
+      ],
+      "language": "fr",
+      "deadline": "2026-11-16",
+      "deadline_source": "publisher_text"
+    },
+    {
+      "id": "5e6128c88ba580f9",
+      "title": "Solar Flare Alert System Helps NASA Rocket Team Decide When to Launch",
+      "summary": "For the first time, scientists have used NASA sounding rockets to study a solar flare in progress, thanks to a new flare alert system…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/11/04/solar-flare-alert-system-helps-nasa-rocket-team-decide-when-to-launch",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-11-04",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "uat-ai-writing-feb2027",
+      "title": {
+        "en": "Call for papers: academic writing in Algeria in the age of AI",
+        "fr": "Appel à communications : l’écriture universitaire à l’ère de l’IA",
+        "ar": "دعوة للمشاركة: الكتابة الأكاديمية في الجزائر في عصر الذكاء الاصطناعي"
+      },
+      "summary": {
+        "en": "A national hybrid conference will explore how AI is changing academic writing, research and scholarly communication in Algeria. Teachers, researchers and doctoral students are invited to submit abstracts of 200–300 words by 27 December. Academic integrity, originality and critical thinking are among the themes.",
+        "fr": "Un colloque national hybride examinera les transformations de l’écriture universitaire, de la recherche et de la communication scientifique liées à l’IA en Algérie. Les enseignants, chercheurs et doctorants sont invités à soumettre un résumé de 200 à 300 mots au plus tard le 27 décembre.",
+        "ar": "يناقش ملتقى وطني هجين أثر الذكاء الاصطناعي في الكتابة الأكاديمية والبحث والتواصل العلمي في الجزائر. يُدعى الأساتذة والباحثون وطلبة الدكتوراه إلى إرسال ملخصات من 200 إلى 300 كلمة بحلول 27 ديسمبر، مع الاهتمام بالنزاهة الأكاديمية والأصالة والتفكير النقدي."
+      },
+      "url": "https://flls.univ-temouchent.edu.dz/actuality/6ae9d0ca946a1",
+      "source": "Faculty of Letters, Languages and Social Sciences, Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-03",
+      "categories": [
+        "university",
+        "conferences",
+        "ai"
+      ],
+      "language": "en",
+      "event_start": "2027-02-03",
+      "event_end": "2027-02-03",
+      "deadline": "2026-12-27",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "55715ba33b8fab1a",
+      "title": "Bourse de mobilité pour les étudiants vers l’Université Lucian Blaga de Sibiu (Roumanie)",
+      "summary": "L’Université Lucian Blaga de Sibiu (Roumanie) a le plaisir de vous informer que l’Appel à candidatures pour le semestre de printemps 2027, s’adressant aux…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6ae9b461f1899",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-03",
+      "categories": [
+        "university",
+        "funding"
+      ],
+      "language": "fr",
+      "deadline": "2026-11-15",
+      "deadline_source": "publisher_text"
+    },
+    {
+      "id": "e4e5a2e3eef2de54",
+      "title": "Offre de bourse chinoise",
+      "summary": "Le ministère de l'Enseignement supérieur et de la Recherche scientifique a reçu une offre de bourse (frais de voyage internationaux non inclus) destinée à…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6ae9a58956cfc",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-03",
+      "categories": [
+        "university",
+        "funding"
+      ],
+      "language": "fr",
+      "deadline": "2027-01-10",
+      "deadline_source": "publisher_text"
+    },
+    {
+      "id": "f57579561169e521",
+      "title": "Prix ENI",
+      "summary": "Prix ​​d'excellence scientifique décerné par la société italienne Eni pour l'année 2027, doté d'une récompense de 25 000 euros. Les inscriptions sont ouvertes jusqu'au…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6ae99fd4be1be",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-03",
+      "categories": [
+        "university"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "9299360c8ab10856",
+      "title": "Mobilité vers Subotica Tech",
+      "summary": "Subotica Tech – Collège des sciences appliquées (Serbie) a le plaisir de vous informer que l’Appel à Candidatures 2026/2027 s’adressant aux étudiants souhaitant effectuer…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6ae87d5f6651b",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-02",
+      "categories": [
+        "university"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "265a210227d6a782",
+      "title": "Ouverture de la trente et unième (31) session de la commission nationale d’évaluation des chercheurs permanents",
+      "summary": "Ouverture de la trente et unième (31) session de la commission nationale d’évaluation des",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/10/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-10-29",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "3c5ba10f277c17a4",
+      "title": "Formation « National Train-the-Trainers » H2skillsMed (27–29 octobre 2026)",
+      "summary": "l’Université d’Aïn Témouchent-Belhadj Bouchaib accueillera, du 27 au 29 octobre 2026, la formation « National Train-the-Trainers » du projet Erasmus+ H2skillsMed, co-financé par l’Union…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.univ-temouchent.edu.dz/event/6addf86d61d55",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-10-25",
+      "categories": [
+        "university",
+        "conferences"
+      ],
+      "language": "fr",
+      "event_start": "2026-10-27"
+    },
+    {
+      "id": "bc5b7ac92ce4b388",
+      "title": "RAPPEL: Projet de la grille d’évaluation pour la promotion au grade de Professeur",
+      "summary": "pour la promotion au grade de Professeur RAPPEL: Projet de la grille d’évaluation pour la",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/10/projet-de-la-grille-devaluation-pour-la-promotion-au-grade-de-professeur",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-10-18",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "unesco-ai-ethics-dec2026",
+      "title": {
+        "en": "UNESCO and ENS-PSL bring researchers together on AI ethics",
+        "fr": "L’UNESCO et l’ENS-PSL réunissent des chercheurs sur l’éthique de l’IA",
+        "ar": "اليونسكو وENS-PSL تجمعان باحثين حول أخلاقيات الذكاء الاصطناعي"
+      },
+      "summary": {
+        "en": "An event in Paris will connect emerging researchers with established scholars working on AI ethics. Organised by UNESCO and the AI & Society Institute at ENS-PSL, the programme includes research presentations, expert discussions and exchanges on international scientific cooperation.",
+        "fr": "Une rencontre à Paris mettra en dialogue de jeunes chercheurs et des spécialistes de l’éthique de l’IA. Organisé par l’UNESCO et l’AI & Society Institute de l’ENS-PSL, le programme prévoit des présentations de recherche, des discussions d’experts et des échanges sur la coopération scientifique internationale.",
+        "ar": "يجمع لقاء في باريس باحثين في بداية مسارهم الأكاديمي وخبراء في أخلاقيات الذكاء الاصطناعي. تنظمه اليونسكو ومعهد الذكاء الاصطناعي والمجتمع في ENS-PSL، ويتضمن عروضاً بحثية ونقاشات متخصصة وتبادلاً حول فرص التعاون العلمي الدولي."
+      },
+      "url": "https://www.unesco.org/en/articles/advancing-research-ethics-ai-dialogue-between-unesco-and-emerging-scholars-field",
       "source": "UNESCO",
-      "date": "2026-11-26",
-      "summary": ""
-    },
-    {
-      "title": "Louis Perez : « L’intelligence artificielle militaire irrigue toute la chaîne de décision » - Institut des hautes études de défense nationale",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1pROHdNek1OeXZVNFJoZkRGcXNGbXgyWnVzZW5pMUtNRFZfNUJBanpFZXY2bUhRazJ5SkpkbUdDZ2YwNE1YaktxTUVaY2NzeHdZTzZVU1pIVWlQQVl6UzVockZYUDVUUnpkZ1BmLVlpbWJsNkNLUl9iYndtZGpVeWY0TGNCbU9uaU9Jb2lJbmlGUmp5ckdTMW0tb09yNk5RRDFKYXZiN2JranJXZ3h5U3B2b1J6T2c5QnhV?oc=5",
-      "source": "Institut des hautes études de défense nationale",
-      "date": "2026-11-09",
-      "summary": ""
-    },
-    {
-      "title": "L’IA maîtrise les sciences du climat… jusqu’à ce que les utilisateurs la contredisent - UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SU2w1RXFGbDFMdWdybHlkaFlRUkN5c3dxX0Y1ZkdSdndNR0c5RUVvYTM0bVBpcF93YmZJMjdJUVRaRm9iaFBtVGpLd0xXQzJoMDlOUnVQMA?oc=5",
-      "source": "UN News",
-      "date": "2026-11-17",
-      "summary": ""
-    },
-    {
-      "title": "ScienceSoft Releases Q3 2026 Insurance AI Trend Watch Report - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRldRRk1LTUpWS1YyTVdlYTJTMUhxSVl2TmRqaFlBeTRMR1RQVXlnbjR1WnU2RVN5N09vNE4zMTR1MGZHVml6aXdNLTN6RkNEcjc1SzBQSWNZSi1uYVJRSjcxdlJ0TC1FMVV6eXVaYUhLeVRodmxCZzJwZXFQdEhqM2xrcGZpNHVmSWx6Q3pDQk5rcnYtUk9OT0cwNHplaXdsZ2lwcGR5dVFjWE1SakM1SVhxckthbkk5Wk5SdFVR?oc=5",
-      "source": "TradingView",
-      "date": "2026-12-04",
-      "summary": ""
+      "source_id": "unesco",
+      "published_at": null,
+      "categories": [
+        "conferences",
+        "ai"
+      ],
+      "language": "en",
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-10",
+      "source_checked_at": "2026-12-08",
+      "curated": true
     }
   ]
 }

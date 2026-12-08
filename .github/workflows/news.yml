@@ -1,10 +1,11 @@
-name: Update scientific news
+name: Update and publish scientific news
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 6 * * *'
+    - cron: '23 */6 * * *'
   push:
+    branches: ['**']
 
 permissions:
   contents: write
@@ -16,42 +17,73 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  update-and-publish:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Get website files
+      - name: Check out website
         uses: actions/checkout@v6
 
-      - name: Refresh scientific news
-        run: |
-          python3 update_news.py
-          python3 -c "import json; data=json.load(open('news.json')); assert any(data.values()), 'No news items available. Check the feed retrieval log.'"
+      - name: Check source parsing and failure retention
+        run: python3 -m unittest discover -s tests -v
 
-      - name: Save updated news
+      - name: Refresh official news
+        id: refresh
+        continue-on-error: true
+        run: python3 update_news.py
+
+      - name: Report source health
+        if: always()
+        env:
+          REFRESH_OUTCOME: ${{ steps.refresh.outcome }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news.json
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path('news.json')
+          data = json.loads(path.read_text()) if path.exists() else {}
+          lines = ['## Scientific news refresh', '', 'Result: ' + os.environ['REFRESH_OUTCOME'], '']
+          lines.append('Last successful source check: ' + str(data.get('last_success_at') or 'none'))
+          lines += ['', '| Source | Status | Items |', '| --- | --- | --- |']
+          for source in data.get('sources', []):
+              lines.append(f"| {source['name']} | {source['status']} | {source.get('count', 'editorial')} |")
+          lines += ['', f"{len(data.get('items', []))} unique news records."]
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as report:
+              report.write('\n'.join(lines) + '\n')
+          PY
+
+      - name: Save generated news data
+        if: always() && steps.refresh.outcome != 'skipped'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add news.json news-data.js
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh scientific news"
+            git commit -m 'Refresh official scientific news'
             git push
           fi
+
+      - name: Require a successful source check before publishing
+        if: steps.refresh.outcome != 'success'
+        run: |
+          echo 'News refresh failed. Retained records are saved; see source status and logs.'
+          exit 1
+
+      - name: Stage public website files
+        run: python3 update_news.py --stage _site
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Prepare website for publishing
+      - name: Upload website artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
 
-      - name: Publish website
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4

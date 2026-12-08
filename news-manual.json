@@ -1,0 +1,230 @@
+{
+  "schema_version": 2,
+  "items": [
+    {
+      "id": "uat-subotica-2026",
+      "title": {
+        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
+        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
+        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
+      },
+      "summary": {
+        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
+        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
+        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
+      "aliases": ["https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"],
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-12-03",
+      "categories": ["funding", "university"],
+      "language": "ar",
+      "deadline": "2026-12-10T23:00:00+01:00",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "uat-blockchain-dec2026",
+      "title": {
+        "en": "Blockchain workshop: from fundamentals to a first smart contract",
+        "fr": "Atelier blockchain : des fondamentaux au premier contrat intelligent",
+        "ar": "ورشة البلوكشين: من الأساسيات إلى أول عقد ذكي"
+      },
+      "summary": {
+        "en": "The Mathematics and Computer Science Department will host a workshop led by Dr Noureddine Lasla of ENSIA. The programme combines blockchain fundamentals with practical development of a voting smart contract in Solidity. The practical session targets the specified Master’s and doctoral students, who should bring a laptop.",
+        "fr": "Le département de mathématiques et d’informatique organise un atelier animé par le Dr Noureddine Lasla de l’ENSIA. Au programme : principes de la blockchain et réalisation d’un contrat de vote en Solidity. La séance pratique concerne les étudiants de master et doctorants indiqués dans l’annonce, avec ordinateur portable.",
+        "ar": "ينظم قسم الرياضيات والإعلام الآلي ورشة يؤطرها الدكتور نور الدين العسلة من المدرسة الوطنية العليا للذكاء الاصطناعي. يتناول البرنامج أساسيات البلوكشين وإنشاء عقد ذكي للتصويت بلغة Solidity. تستهدف الحصة التطبيقية طلبة الماستر والدكتوراه المعنيين في الإعلان، مع ضرورة إحضار حاسوب محمول."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/event/6b068bf32ff69",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-11-25",
+      "categories": ["university", "conferences", "science"],
+      "language": "ar",
+      "event_start": "2026-12-16",
+      "event_end": "2026-12-16",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "h2skillsmed-jan2027",
+      "title": {
+        "en": "Green hydrogen: universities and industry meet in Mostaganem",
+        "fr": "Hydrogène vert : rencontre université–industrie à Mostaganem",
+        "ar": "الهيدروجين الأخضر: لقاء بين الجامعة والصناعة في مستغانم"
+      },
+      "summary": {
+        "en": "The Erasmus+ H2skillsMED project will bring universities, industry and public institutions together for a two-day workshop on green-hydrogen skills and cooperation. Abdelhamid Ibn Badis University in Mostaganem will host the event, which focuses on developing the Mediterranean hydrogen sector.",
+        "fr": "Le projet Erasmus+ H2skillsMED réunira universités, industriels et institutions publiques autour des compétences et de la coopération dans l’hydrogène vert. L’atelier de deux jours se tiendra à l’université Abdelhamid Ibn Badis de Mostaganem et portera sur le développement de la filière en Méditerranée.",
+        "ar": "يجمع مشروع إيراسموس+ H2skillsMED الجامعات والقطاع الصناعي والمؤسسات العمومية في ورشة حول مهارات الهيدروجين الأخضر والتعاون. تستضيف جامعة عبد الحميد بن باديس بمستغانم اللقاء على مدار يومين، لدعم تطوير قطاع الهيدروجين الأخضر في منطقة البحر الأبيض المتوسط."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/event/6b0e7b5c4deaf",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-12-01",
+      "categories": ["university", "conferences", "science"],
+      "language": "ar",
+      "event_start": "2027-01-19",
+      "event_end": "2027-01-20",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "lmrise-workshop-dec2026",
+      "title": {
+        "en": "LMRiSE workshop: materials, polymers and formulations",
+        "fr": "Atelier LMRiSE : matériaux, polymères et formulations",
+        "ar": "ورشة مخبر LMRiSE: المواد والبوليمرات والتركيبات"
+      },
+      "summary": {
+        "en": "The announced programme for LMRiSE’s second scientific workshop focused on materials and polymer applications in health, industry and the environment. It combined specialist talks and practical sessions, covering drug-delivery materials, renewable hydrogen and formulations based on natural substances.",
+        "fr": "Le programme annoncé du deuxième atelier scientifique du LMRiSE portait sur les matériaux et les polymères pour la santé, l’industrie et l’environnement. Il associait conférences et travaux pratiques, abordant la délivrance de médicaments, l’hydrogène renouvelable et les formulations à base de substances naturelles.",
+        "ar": "تناول البرنامج المعلن للورشة العلمية الثانية لمخبر LMRiSE تطبيقات المواد والبوليمرات في الصحة والصناعة والبيئة. وجمع بين المحاضرات المتخصصة والورشات التطبيقية، متطرقاً إلى أنظمة إيصال الأدوية والهيدروجين المتجدد والتركيبات القائمة على المواد الطبيعية."
+      },
+      "url": "https://fst.univ-temouchent.edu.dz/event/6b1001b5f3448",
+      "internal_url": "workshop.html",
+      "source": "Faculty of Science and Technology, Aïn Témouchent",
+      "source_id": "fst",
+      "published_at": "2026-12-02",
+      "categories": ["university", "conferences", "science"],
+      "language": "ar",
+      "event_start": "2026-12-03",
+      "event_end": "2026-12-03",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "uat-ai-writing-feb2027",
+      "title": {
+        "en": "Call for papers: academic writing in Algeria in the age of AI",
+        "fr": "Appel à communications : l’écriture universitaire à l’ère de l’IA",
+        "ar": "دعوة للمشاركة: الكتابة الأكاديمية في الجزائر في عصر الذكاء الاصطناعي"
+      },
+      "summary": {
+        "en": "A national hybrid conference will explore how AI is changing academic writing, research and scholarly communication in Algeria. Teachers, researchers and doctoral students are invited to submit abstracts of 200–300 words by 27 December. Academic integrity, originality and critical thinking are among the themes.",
+        "fr": "Un colloque national hybride examinera les transformations de l’écriture universitaire, de la recherche et de la communication scientifique liées à l’IA en Algérie. Les enseignants, chercheurs et doctorants sont invités à soumettre un résumé de 200 à 300 mots au plus tard le 27 décembre.",
+        "ar": "يناقش ملتقى وطني هجين أثر الذكاء الاصطناعي في الكتابة الأكاديمية والبحث والتواصل العلمي في الجزائر. يُدعى الأساتذة والباحثون وطلبة الدكتوراه إلى إرسال ملخصات من 200 إلى 300 كلمة بحلول 27 ديسمبر، مع الاهتمام بالنزاهة الأكاديمية والأصالة والتفكير النقدي."
+      },
+      "url": "https://flls.univ-temouchent.edu.dz/actuality/6ae9d0ca946a1",
+      "source": "Faculty of Letters, Languages and Social Sciences, Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-11-03",
+      "categories": ["university", "conferences", "ai"],
+      "language": "en",
+      "event_start": "2027-02-03",
+      "event_end": "2027-02-03",
+      "deadline": "2026-12-27",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mesrs-habilitation-dec2026",
+      "title": {
+        "en": "MESRS announces the tenth habilitation application session",
+        "fr": "MESRS : ouverture de la dixième session d’habilitation universitaire",
+        "ar": "وزارة التعليم العالي تعلن الدورة العاشرة للتأهيل الجامعي"
+      },
+      "summary": {
+        "en": "The ministry has announced a new habilitation application session for eligible candidates. Applications must be submitted through the PROGRES platform from 9 to 31 December 2026. The official announcement provides the eligibility references and the session calendar.",
+        "fr": "Le ministère annonce une nouvelle session d’habilitation universitaire pour les candidats remplissant les conditions requises. Les candidatures sont à déposer sur la plateforme PROGRES du 9 au 31 décembre 2026. L’annonce officielle précise les références réglementaires et le calendrier de la session.",
+        "ar": "أعلنت الوزارة عن دورة جديدة للتأهيل الجامعي لفائدة المترشحين المستوفين للشروط. تُودَع الملفات عبر منصة PROGRES من 9 إلى 31 ديسمبر 2026. يتضمن الإعلان الرسمي المراجع التنظيمية المتعلقة بشروط الترشح ورزنامة الدورة."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/organisation-de-la-cinquieme-5-eme-session-en-vue-de-lobtention-de-lhabilitation-universitaire-2/",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": ["mesrs"],
+      "language": "fr",
+      "deadline": "2026-12-31",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mit-ai-scientists-dec2026",
+      "title": {
+        "en": "What changes for scientists as AI becomes more capable?",
+        "fr": "Quel rôle pour les scientifiques face aux progrès de l’IA ?",
+        "ar": "كيف يتغير دور العلماء مع تطور قدرات الذكاء الاصطناعي؟"
+      },
+      "summary": {
+        "en": "At an MIT discussion, Demis Hassabis and Sally Kornbluth examined AI’s implications for scientific discovery and the role of universities. Their conversation addressed research opportunities alongside the challenges created by rapid commercial deployment, competition and responsible development.",
+        "fr": "Lors d’un échange au MIT, Demis Hassabis et Sally Kornbluth ont examiné les effets de l’IA sur la découverte scientifique et le rôle des universités. La discussion a abordé les possibilités de recherche ainsi que les enjeux de concurrence, de diffusion commerciale rapide et de développement responsable.",
+        "ar": "ناقش ديميس هاسابيس وسالي كورنبلوث في معهد MIT أثر الذكاء الاصطناعي في الاكتشاف العلمي ودور الجامعات. وتناول الحوار فرص البحث، إلى جانب التحديات المرتبطة بالتسويق السريع للتقنيات والمنافسة وضرورة التطوير المسؤول."
+      },
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-07",
+      "categories": ["ai", "science"],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mit-chaos-boundedness-2026",
+      "title": {
+        "en": "AI models of chaotic systems with boundedness guarantees",
+        "fr": "Des modèles d’IA pour les systèmes chaotiques avec garanties de bornitude",
+        "ar": "نماذج ذكاء اصطناعي للأنظمة الفوضوية بضمانات لبقاء المسارات محدودة"
+      },
+      "summary": {
+        "en": "MIT researchers describe a method that constrains learned models of chaotic dynamics using an energy-like function and a projection layer. It aims to preserve complex behaviour while preventing simulated trajectories from growing without bound, with potential applications to climate and fluid systems.",
+        "fr": "Des chercheurs du MIT proposent de contraindre les modèles appris de dynamiques chaotiques au moyen d’une fonction de type énergie et d’une couche de projection. L’approche préserve des comportements complexes tout en empêchant la croissance illimitée des trajectoires simulées, avec des applications possibles au climat et aux fluides.",
+        "ar": "يقترح باحثون من MIT طريقة لتقييد النماذج المتعلَّمة للديناميكيات الفوضوية باستخدام دالة شبيهة بالطاقة وطبقة إسقاط. تهدف الطريقة إلى الحفاظ على السلوك المعقد مع منع النمو غير المحدود للمسارات المحاكاة، مع تطبيقات محتملة في المناخ وديناميكيات الموائع."
+      },
+      "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-11-20",
+      "categories": ["ai", "science"],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "nasa-congo-fire-dec2026",
+      "title": {
+        "en": "Satellite observations help investigate fire risks in the Congo Basin",
+        "fr": "Les satellites au service de l’étude des incendies dans le bassin du Congo",
+        "ar": "رصد الأقمار الصناعية يدعم دراسة مخاطر الحرائق في حوض الكونغو"
+      },
+      "summary": {
+        "en": "A NASA-supported study examines how agricultural burning, forest clearing and changing climate conditions could affect fire risk in the Congo Basin. Researchers discuss combining satellite measurements with field observations and local knowledge to better monitor threats to these carbon-rich tropical forests.",
+        "fr": "Une étude soutenue par la NASA examine l’effet des brûlis agricoles, du défrichement et du climat sur les risques d’incendie dans le bassin du Congo. Elle propose de combiner observations satellitaires, mesures de terrain et connaissances locales pour mieux surveiller ces forêts tropicales riches en carbone.",
+        "ar": "تبحث دراسة بدعم من ناسا تأثير الحرق الزراعي وإزالة الغابات وتغير المناخ في مخاطر الحرائق بحوض الكونغو. ويناقش الباحثون الجمع بين قياسات الأقمار الصناعية والرصد الميداني والمعارف المحلية لتحسين متابعة الأخطار التي تهدد هذه الغابات الاستوائية الغنية بالكربون."
+      },
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest/",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-12-08",
+      "categories": ["science"],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "unesco-ai-ethics-dec2026",
+      "title": {
+        "en": "UNESCO and ENS-PSL bring researchers together on AI ethics",
+        "fr": "L’UNESCO et l’ENS-PSL réunissent des chercheurs sur l’éthique de l’IA",
+        "ar": "اليونسكو وENS-PSL تجمعان باحثين حول أخلاقيات الذكاء الاصطناعي"
+      },
+      "summary": {
+        "en": "An event in Paris will connect emerging researchers with established scholars working on AI ethics. Organised by UNESCO and the AI & Society Institute at ENS-PSL, the programme includes research presentations, expert discussions and exchanges on international scientific cooperation.",
+        "fr": "Une rencontre à Paris mettra en dialogue de jeunes chercheurs et des spécialistes de l’éthique de l’IA. Organisé par l’UNESCO et l’AI & Society Institute de l’ENS-PSL, le programme prévoit des présentations de recherche, des discussions d’experts et des échanges sur la coopération scientifique internationale.",
+        "ar": "يجمع لقاء في باريس باحثين في بداية مسارهم الأكاديمي وخبراء في أخلاقيات الذكاء الاصطناعي. تنظمه اليونسكو ومعهد الذكاء الاصطناعي والمجتمع في ENS-PSL، ويتضمن عروضاً بحثية ونقاشات متخصصة وتبادلاً حول فرص التعاون العلمي الدولي."
+      },
+      "url": "https://www.unesco.org/en/articles/advancing-research-ethics-ai-dialogue-between-unesco-and-emerging-scholars-field",
+      "source": "UNESCO",
+      "source_id": "unesco",
+      "published_at": null,
+      "categories": ["conferences", "ai"],
+      "language": "en",
+      "event_start": "2026-12-10",
+      "event_end": "2026-12-10",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    }
+  ]
+}
