@@ -1,14 +1,14 @@
 window.LMRISE_NEWS = {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:49:23Z",
-  "last_success_at": "2026-12-08T20:49:23Z",
+  "generated_at": "2026-12-09T06:11:18Z",
+  "last_success_at": "2026-12-09T06:11:18Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@ window.LMRISE_NEWS = {
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@ window.LMRISE_NEWS = {
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@ window.LMRISE_NEWS = {
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@ window.LMRISE_NEWS = {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@ window.LMRISE_NEWS = {
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-08T20:49:23Z",
-      "last_checked": "2026-12-08T20:49:23Z",
+      "last_success_at": "2026-12-09T06:11:18Z",
+      "last_checked": "2026-12-09T06:11:18Z",
       "status": "ok",
       "count": 6
     },
@@ -67,6 +67,36 @@ window.LMRISE_NEWS = {
     }
   ],
   "items": [
+    {
+      "id": "035f724d84246441",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-09",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "666323cba61f113a",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-09",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "nasa-congo-fire-dec2026",
       "title": {
@@ -89,6 +119,35 @@ window.LMRISE_NEWS = {
       "language": "en",
       "source_checked_at": "2026-12-08",
       "curated": true
+    },
+    {
+      "id": "46d6ee34272f13a0",
+      "title": "Prolongation des délais relatifs à l’organisation de la trente et unième (31) session de la commission nationale d’évaluation des chercheurs permanents",
+      "summary": "Prolongation des délais relatifs à l’organisation de la trente et unième (31) session de",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-08",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "c2958e2e2ca572e7",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-08",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
     },
     {
       "id": "mit-ai-scientists-dec2026",
@@ -278,51 +337,6 @@ window.LMRISE_NEWS = {
       "event_end": "2027-01-20",
       "source_checked_at": "2026-12-08",
       "curated": true
-    },
-    {
-      "id": "613560cffec55174",
-      "title": "Children, AI, and chatbots",
-      "summary": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-01",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "1fa1935d31dccbd0",
-      "title": "A new form of memory helps robots learn complex skills",
-      "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-01",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "b38afe7441a14290",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-11-30",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
     },
     {
       "id": "uat-blockchain-dec2026",
@@ -551,20 +565,6 @@ window.LMRISE_NEWS = {
       "published_at": "2026-11-02",
       "categories": [
         "university"
-      ],
-      "language": "fr"
-    },
-    {
-      "id": "265a210227d6a782",
-      "title": "Ouverture de la trente et unième (31) session de la commission nationale d’évaluation des chercheurs permanents",
-      "summary": "Ouverture de la trente et unième (31) session de la commission nationale d’évaluation des",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://www.mesrs.dz/fr/2026/10/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
-      "source": "MESRS Algeria",
-      "source_id": "mesrs",
-      "published_at": "2026-10-29",
-      "categories": [
-        "mesrs"
       ],
       "language": "fr"
     },
