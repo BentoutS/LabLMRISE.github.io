@@ -828,14 +828,17 @@
       </div>
 
 </details>
+      <figure class="team-group-photo" id="team-photo">
+        <img src="assets/people/lmrise-team.webp" alt="Members of the LMRiSE laboratory gathered together" width="1536" height="1152" loading="lazy" decoding="async">
+      </figure>
     </div>
   </section>
 
   <!-- ================= DIRECTOR ================= -->
   <section id="direction">
     <div class="wrap director">
-      <div class="director-photo" aria-hidden="true">
-        <span class="director-emblem">LB</span>
+      <div class="director-photo">
+        <img class="director-img" src="assets/people/lamia-bennabi.webp" alt="Dr Lamia Bennabi" width="1536" height="1024" loading="lazy" decoding="async">
       </div>
       <div class="director-info">
         <span class="role"><svg class="icon"><use href="#i-award"/></svg><span data-i18n="director.role">Laboratory Director</span></span>
@@ -1307,6 +1310,7 @@ const teams = [
     acro: "",
     title: "Chemical and Biological Studies on Nanomaterials Composites",
     lead: "Dr Lamia Bennabi",
+    portrait: { src: "assets/people/lamia-bennabi.webp", width: 1536, height: 1024, zoom: 1.8, origin: "54% 43%" },
     topics: ["Nanomaterials", "Polymer composites", "Chemical characterization", "Biological applications"],
     members: [
       ["Lamia Bennabi", "FST, University of Ain Temouchent", "chef", "chef"],
@@ -1348,6 +1352,7 @@ const teams = [
     acro: "",
     title: "Innovative Materials, AI and Environmental Valorization",
     lead: "Pr Hafida Marouf",
+    portrait: { src: "assets/people/hafida-marouf.webp", width: 1152, height: 1536, zoom: 2.35, origin: "46% 41%" },
     topics: ["Innovative materials", "Machine learning for materials prediction", "Environmental valorization", "Data-driven materials design"],
     members: [
       ["Dr Hafida Marouf", "FST, University of Ain Temouchent", "chef", "chef"],
@@ -1365,6 +1370,7 @@ const teams = [
     acro: "MCASM",
     title: "Advanced Biomathematics Innovation",
     lead: "Pr Soufiane Bentout",
+    portrait: { src: "assets/people/soufiane-bentout.webp", width: 1536, height: 1536, zoom: 1.9, origin: "50% 40%" },
     topics: ["Mathematical biology", "Epidemiological modeling", "Dynamical systems", "Computational biomathematics"],
     publications: [
       "Bentout, S. (2026). Analysis of traveling wave solutions for an SIS model with age structure. <i>Zeitschrift für angewandte Mathematik und Physik</i>, 77, 79. <a href=\"https://doi.org/10.1007/s00033-025-02703-7\" target=\"_blank\" rel=\"noopener\">doi.org/10.1007/s00033-025-02703-7</a>",
@@ -1433,6 +1439,10 @@ const teams = [
   }
 ];
 
+function renderPortrait(photo, name, className){
+  return `<span class="portrait-frame ${className}" style="--portrait-zoom:${photo.zoom};--portrait-origin:${photo.origin}"><img src="${photo.src}" alt="${name}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async"></span>`;
+}
+
 function renderTeamCards(){
   const grid = document.getElementById('teamsGrid');
   const openIds = new Set(Array.from(grid.querySelectorAll('.tcard.open')).map(c => c.id));
@@ -1449,9 +1459,11 @@ function renderTeamCards(){
       const roleLabel = (ROLE_LABELS[currentLang] && ROLE_LABELS[currentLang][m[2]]) || m[2];
       const p = m[4];
       const initials = m[0].split(' ').filter(Boolean).map(w => w[0]).slice(0,2).join('').toUpperCase();
-      const avatarHtml = (p && p.photo)
-        ? `<img class="m-avatar" src="${p.photo}" alt="${m[0]}">`
-        : `<span class="m-avatar m-avatar-initials">${initials}</span>`;
+      const avatarHtml = m[3] === 'chef' && team.portrait
+        ? renderPortrait(team.portrait, m[0], 'member-portrait')
+        : (p && p.photo)
+          ? `<img class="m-avatar" src="${p.photo}" alt="${m[0]}" loading="lazy" decoding="async">`
+          : `<span class="m-avatar m-avatar-initials">${initials}</span>`;
       const linksHtml = p ? `<div class="profile-links">
           ${p.homepage ? `<a href="${p.homepage}" target="_blank" rel="noopener" title="Personal homepage"><svg class="icon"><use href="#i-target"/></svg></a>` : ''}
           ${p.orcid ? `<a href="${p.orcid}" target="_blank" rel="noopener" title="ORCID"><svg class="icon"><use href="#i-badge"/></svg></a>` : ''}
@@ -1468,6 +1480,9 @@ function renderTeamCards(){
     }).join('');
 
     const t = TEAM_UI[currentLang];
+    const leaderHtml = team.portrait
+      ? `<div class="team-leader">${renderPortrait(team.portrait, team.lead, 'leader-portrait')}<div class="team-leader-copy"><span>${t.teamLeader}</span><b>${team.lead}</b></div></div>`
+      : `<p class="lead"><svg class="icon"><use href="#i-award"/></svg>${t.teamLeader}: <b>${team.lead}</b></p>`;
 
     const topicsHtml = (team.topics && team.topics.length)
       ? `<div class="tcard-block">
@@ -1496,7 +1511,7 @@ function renderTeamCards(){
         ${team.acro ? `<span class="tcard-acro">${team.acro}</span>` : ''}
       </div>
       <h3>${team.title}</h3>
-      <p class="lead"><svg class="icon"><use href="#i-award"/></svg>${t.teamLeader}: <b>${team.lead}</b></p>
+      ${leaderHtml}
       <div class="team-link-row">
         ${team.link ? `<a class="team-link" href="${team.link}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg>${t.teamPage}</a>` : ''}
         ${team.homepage ? `<a class="team-link" href="${team.homepage}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-target"/></svg>${t.homepage}</a>` : ''}

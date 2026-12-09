@@ -37,4 +37,19 @@ header.site{background:#ffffffed;border-bottom:1px solid #e4ebf3;box-shadow:none
 .dlinks{min-width:0}.dlinks a{min-width:0;max-width:100%;overflow-wrap:anywhere}.director-info{min-width:0}
 .news-event.notice{background:#f0f3f7;color:#607085}
 
+/* Original laboratory portraits, framed without changing the supplied files. */
+.portrait-frame{position:relative;display:block;overflow:hidden;flex-shrink:0;background:#edf3fa;border:1px solid #d7e3ef}
+.portrait-frame img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(var(--portrait-zoom,1));transform-origin:var(--portrait-origin,center)}
+.team-leader{display:flex;align-items:center;gap:16px;margin:18px 0 4px;min-width:0}
+.leader-portrait{width:96px;height:96px;border-radius:16px}
+.team-leader-copy{min-width:0;text-align:start}
+.team-leader-copy span{display:block;font-size:.875rem;line-height:1.5;color:var(--text-muted);margin-bottom:5px}
+.team-leader-copy b{display:block;font-size:1rem;line-height:1.45;font-weight:600;color:var(--text);overflow-wrap:anywhere}
+.member-portrait{width:32px;height:32px;border-radius:50%}
+.director-photo{width:100%}
+.director-photo .director-img{transform:scale(1.8);transform-origin:54% 43%}
+.team-group-photo{max-width:1000px;margin:36px auto 0;border:1px solid #dce6ef;border-radius:20px;overflow:hidden;background:#edf3fa;box-shadow:var(--shadow-sm)}
+.team-group-photo img{display:block;width:100%;height:auto}
+@media(max-width:620px){.team-leader{gap:13px}.leader-portrait{width:84px;height:84px;border-radius:14px}.director-photo{width:180px;max-width:100%}.team-group-photo{margin-top:26px;border-radius:14px}}
+
 @media(max-width:400px){.brand-text span{display:none}.brand{gap:9px}.brand img{width:36px;height:36px}header.site nav{min-height:68px}.hero-kicker{flex-wrap:nowrap;align-items:center;font-size:.64rem}.hero-kicker span{max-width:240px}.hero-kicker .univ-mark{flex-shrink:0}}
