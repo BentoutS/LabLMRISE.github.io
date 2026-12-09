@@ -46,6 +46,28 @@
     {
       "id": "unesco", "name": "UNESCO", "url": "https://www.unesco.org/en/events",
       "parser": "curated", "categories": ["ai", "conferences"], "language": "en"
+    },
+    {
+      "id": "cimpa",
+      "name": "CIMPA",
+      "url": "https://www.cimpa.info/en/node/63",
+      "parser": "curated",
+      "categories": [
+        "conferences",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "imu",
+      "name": "International Mathematical Union",
+      "url": "https://www.mathunion.org/cdc/grants/SRF",
+      "parser": "curated",
+      "categories": [
+        "funding",
+        "science"
+      ],
+      "language": "en"
     }
   ]
 }

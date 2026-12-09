@@ -225,6 +225,103 @@
       "event_end": "2026-12-10",
       "source_checked_at": "2026-12-08",
       "curated": true
+    },
+    {
+      "id": "mesrs-cnec-31-dec2026",
+      "title": {
+        "en": "MESRS revises the schedule for the 31st permanent researcher evaluation",
+        "fr": "MESRS : calendrier révisé de la 31e session d’évaluation des chercheurs permanents",
+        "ar": "وزارة التعليم العالي تعدّل رزنامة الدورة الـ31 لتقييم الباحثين الدائمين"
+      },
+      "summary": {
+        "en": "The ministry extended the evaluation period through 17 December. Initial results are due on 21 December; appeals may be lodged on the platform from 21 to 24 December. Final results after appeals are scheduled for 31 December 2026.",
+        "fr": "Le ministère prolonge l’évaluation des dossiers jusqu’au 17 décembre. Les premiers résultats sont prévus le 21 décembre. Les recours pourront être déposés sur la plateforme du 21 au 24 décembre, avant la publication des résultats définitifs le 31 décembre 2026.",
+        "ar": "مددت الوزارة فترة تقييم الملفات إلى غاية 17 ديسمبر. تُعلَن النتائج الأولية يوم 21 ديسمبر، وتُودَع الطعون عبر المنصة من 21 إلى 24 ديسمبر. وتُعلَن النتائج النهائية بعد الطعون يوم 31 ديسمبر 2026."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-08",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "source_checked_at": "2026-12-09",
+      "curated": true
+    },
+    {
+      "id": "mesrs-cun-55-dec2026",
+      "title": {
+        "en": "MESRS announces the 55th National University Commission session",
+        "fr": "MESRS : ouverture de la 55e session de la Commission universitaire nationale",
+        "ar": "وزارة التعليم العالي تعلن افتتاح الدورة الـ55 للجنة الجامعية الوطنية"
+      },
+      "summary": {
+        "en": "Applications for the 55th session can be filed through PROGRÈS from 12 to 31 December 2026. The ministry’s announcement provides the eligibility criteria, assessment grid and activity report template. Initial results are scheduled for 4 February 2027.",
+        "fr": "Les dossiers de candidature à la 55e session sont à déposer via PROGRÈS du 12 au 31 décembre 2026. Le ministère fournit les conditions, la grille d’évaluation et le modèle de rapport d’activités. Les premiers résultats sont prévus le 4 février 2027.",
+        "ar": "تُودَع ملفات الترشح للدورة الـ55 عبر منصة PROGRÈS من 12 إلى 31 ديسمبر 2026. ويتيح إعلان الوزارة شروط الترشح وشبكة التقييم ونموذج تقرير النشاط. ومن المقرر إعلان النتائج الأولية في 4 فبراير 2027."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-53-session-de-la-commission-universitaire-nationale",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "deadline": "2026-12-31",
+      "source_checked_at": "2026-12-09",
+      "curated": true
+    },
+    {
+      "id": "cimpa-geometry-dynamics-algiers-2027",
+      "title": {
+        "en": "CIMPA research school on geometry and dynamics in Algiers",
+        "fr": "École de recherche CIMPA en géométrie et dynamique à Alger",
+        "ar": "مدرسة بحثية لـCIMPA في الهندسة والديناميكا بالجزائر العاصمة"
+      },
+      "summary": {
+        "en": "The National Higher School of Mathematics in Sidi Abdellah will host the CIMPA school from 23 May to 3 June 2027. Courses taught in English are designed for Master’s and doctoral students and connect Riemannian and Lorentzian geometry with dynamical systems. Applications close on 23 January.",
+        "fr": "L’École nationale supérieure de mathématiques de Sidi Abdellah accueillera cette école CIMPA du 23 mai au 3 juin 2027. Les cours, en anglais, s’adressent aux étudiants de master et de doctorat et relient les géométries riemannienne et lorentzienne aux systèmes dynamiques. Candidatures jusqu’au 23 janvier.",
+        "ar": "تستضيف المدرسة الوطنية العليا للرياضيات بسيدي عبد الله هذه المدرسة البحثية من 23 مايو إلى 3 يونيو 2027. وتُقدَّم الدروس بالإنجليزية لطلبة الماستر والدكتوراه، وتربط الهندستين الريمانية واللورنتزية بالأنظمة الديناميكية. آخر أجل للترشح هو 23 يناير."
+      },
+      "url": "https://www.cimpa.info/en/ecoles/geometry-and-dynamics",
+      "source": "CIMPA",
+      "source_id": "cimpa",
+      "categories": [
+        "conferences",
+        "science"
+      ],
+      "language": "en",
+      "event_start": "2027-05-23",
+      "event_end": "2027-06-03",
+      "deadline": "2027-01-23",
+      "source_checked_at": "2026-12-09",
+      "curated": true
+    },
+    {
+      "id": "imu-simons-final-call-2027",
+      "title": {
+        "en": "IMU–Simons: final call for funded mathematics research visits",
+        "fr": "IMU–Simons : dernier appel pour des séjours de recherche en mathématiques",
+        "ar": "IMU–Simons: الدعوة الأخيرة لتمويل زيارات بحثية في الرياضيات"
+      },
+      "summary": {
+        "en": "The final IMU–Simons round offers USD 5,000–15,000 for collaborative mathematics visits of one to three months. Applicants must hold a mathematics PhD and a permanent post in an eligible country; Algeria is listed. A host invitation and research plan are required. Applications close on 15 January 2027.",
+        "fr": "Le dernier appel IMU–Simons propose un financement de 5 000 à 15 000 dollars américains pour des séjours collaboratifs d’un à trois mois. Il s’adresse aux titulaires d’un doctorat en mathématiques occupant un poste permanent dans un pays admissible, dont l’Algérie. Une invitation d’accueil et un projet scientifique sont requis. Échéance : 15 janvier 2027.",
+        "ar": "يتيح آخر نداء لبرنامج IMU–Simons تمويلاً من 5,000 إلى 15,000 دولار أمريكي لزيارات بحثية مشتركة في الرياضيات تدوم من شهر إلى ثلاثة أشهر. يشترط الحصول على دكتوراه في الرياضيات وشغل منصب دائم في بلد مؤهّل، ومن هذه البلدان الجزائر. يلزم تقديم دعوة من الجهة المستضيفة وخطة بحث. آخر أجل: 15 يناير 2027."
+      },
+      "url": "https://www.mathunion.org/cdc/grants/SRF",
+      "source": "International Mathematical Union",
+      "source_id": "imu",
+      "categories": [
+        "funding",
+        "science"
+      ],
+      "language": "en",
+      "deadline": "2027-01-15",
+      "source_checked_at": "2026-12-09",
+      "curated": true
     }
   ]
 }
