@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T06:49:03Z",
-  "last_success_at": "2026-12-09T06:49:03Z",
+  "generated_at": "2026-12-09T11:46:10Z",
+  "last_success_at": "2026-12-09T11:46:10Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-09T06:49:03Z",
-      "last_checked": "2026-12-09T06:49:03Z",
+      "last_success_at": "2026-12-09T11:46:10Z",
+      "last_checked": "2026-12-09T11:46:10Z",
       "status": "ok",
       "count": 6
     },
@@ -89,6 +89,36 @@
       "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S",
       "summary_kind": "publisher_excerpt",
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-09",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "eb622fad40b9b978",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-09",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "3216db47d4e571fe",
+      "title": "A better way to identify unknown molecules",
+      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
       "source": "MIT News",
       "source_id": "mit-ai",
       "published_at": "2026-12-09",
@@ -273,36 +303,6 @@
       "deadline": "2026-12-10T23:00:00+01:00",
       "source_checked_at": "2026-12-08",
       "curated": true
-    },
-    {
-      "id": "12d55e7e931a1f39",
-      "title": "Could AI be used to predict pregnancy complications?",
-      "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-03",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "5d9050077246ddf6",
-      "title": "Seeing the future with enterprise AI",
-      "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-03",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
     },
     {
       "id": "lmrise-workshop-dec2026",
