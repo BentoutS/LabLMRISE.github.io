@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T03:25:36Z",
-  "last_success_at": "2026-12-10T03:25:36Z",
+  "generated_at": "2026-12-10T23:14:15Z",
+  "last_success_at": "2026-12-10T23:14:15Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-10T03:25:36Z",
-      "last_checked": "2026-12-10T03:25:36Z",
+      "last_success_at": "2026-12-10T23:14:15Z",
+      "last_checked": "2026-12-10T23:14:15Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,35 @@
     }
   ],
   "items": [
+    {
+      "id": "fc1290c87b37f21e",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-10",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "cbae37685b7b75d9",
+      "title": "Rock Patterns on Moon Reveal Hidden History, NASA Scientists Find",
+      "summary": "NASA scientists studied how rocks are distributed across the Moon’s nearside lava plains to figure out what that pattern could reveal about a region’s…",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-12-10",
+      "categories": [
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "f2c9b733f7560e35",
       "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
@@ -149,21 +178,6 @@
       "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring",
       "summary_kind": "publisher_excerpt",
       "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-09",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "666323cba61f113a",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
       "source": "MIT News",
       "source_id": "mit-ai",
       "published_at": "2026-12-09",
@@ -513,20 +527,6 @@
       "language": "fr",
       "deadline": "2026-11-16",
       "deadline_source": "publisher_text"
-    },
-    {
-      "id": "5e6128c88ba580f9",
-      "title": "Solar Flare Alert System Helps NASA Rocket Team Decide When to Launch",
-      "summary": "For the first time, scientists have used NASA sounding rockets to study a solar flare in progress, thanks to a new flare alert system…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://science.nasa.gov/blogs/science-news/2026/11/04/solar-flare-alert-system-helps-nasa-rocket-team-decide-when-to-launch",
-      "source": "NASA Science",
-      "source_id": "nasa-science",
-      "published_at": "2026-11-04",
-      "categories": [
-        "science"
-      ],
-      "language": "en"
     },
     {
       "id": "uat-ai-writing-feb2027",
