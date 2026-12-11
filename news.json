@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T23:14:15Z",
-  "last_success_at": "2026-12-10T23:14:15Z",
+  "generated_at": "2026-12-11T15:29:24Z",
+  "last_success_at": "2026-12-11T15:29:24Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-10T23:14:15Z",
-      "last_checked": "2026-12-10T23:14:15Z",
+      "last_success_at": "2026-12-11T15:29:24Z",
+      "last_checked": "2026-12-11T15:29:24Z",
       "status": "ok",
       "count": 6
     },
