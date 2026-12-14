@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T14:37:17Z",
-  "last_success_at": "2026-12-14T14:37:17Z",
+  "generated_at": "2026-12-14T23:24:06Z",
+  "last_success_at": "2026-12-14T23:24:06Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-14T14:37:17Z",
-      "last_checked": "2026-12-14T14:37:17Z",
+      "last_success_at": "2026-12-14T23:24:06Z",
+      "last_checked": "2026-12-14T23:24:06Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,48 @@
     }
   ],
   "items": [
+    {
+      "id": "aaecc70a8be937eb",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-14",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
+    {
+      "id": "rama14-june2027",
+      "title": {
+        "en": "RAMA’14: 14th Meeting on Mathematical Analysis and its Applications",
+        "fr": "RAMA’14 : 14e Rencontre d’analyse mathématique et applications",
+        "ar": "RAMA’14: الملتقى الرابع عشر للتحليل الرياضياتي وتطبيقاته"
+      },
+      "summary": {
+        "en": "Belhadj Bouchaib University of Aïn Témouchent will host RAMA’14 from 20 to 24 June 2027, under the high patronage of the Minister of Higher Education and Scientific Research. The meeting focuses on mathematical analysis and its applications. Researchers and doctoral students are invited to consult the conference website for registration, abstract submission and deadlines.",
+        "fr": "L’université Belhadj Bouchaib d’Aïn Témouchent accueillera RAMA’14 du 20 au 24 juin 2027, sous le haut patronage du ministre de l’Enseignement supérieur et de la Recherche scientifique. La rencontre porte sur l’analyse mathématique et ses applications. Les chercheurs et doctorants sont invités à consulter le site de la rencontre pour les inscriptions, la soumission des résumés et les dates limites.",
+        "ar": "تحتضن جامعة عين تموشنت بلحاج بوشعيب الملتقى الرابع عشر للتحليل الرياضياتي وتطبيقاته من 20 إلى 24 جوان 2027، تحت الرعاية السامية لوزير التعليم العالي والبحث العلمي. يُدعى الباحثون وطلبة الدكتوراه إلى الاطلاع على الموقع الرسمي للملتقى لمعرفة إجراءات التسجيل وإرسال الملخصات والآجال المحددة."
+      },
+      "url": "https://rama14.univ-temouchent.edu.dz/en",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-12-11",
+      "categories": [
+        "university",
+        "conferences",
+        "science"
+      ],
+      "language": "en",
+      "event_start": "2027-06-20",
+      "event_end": "2027-06-24",
+      "source_checked_at": "2026-12-15",
+      "curated": true
+    },
     {
       "id": "fc1290c87b37f21e",
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
@@ -163,21 +205,6 @@
       "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering",
       "summary_kind": "publisher_excerpt",
       "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-09",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "3216db47d4e571fe",
-      "title": "A better way to identify unknown molecules",
-      "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
       "source": "MIT News",
       "source_id": "mit-ai",
       "published_at": "2026-12-09",
