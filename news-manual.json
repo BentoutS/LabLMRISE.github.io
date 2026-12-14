@@ -2,6 +2,33 @@
   "schema_version": 2,
   "items": [
     {
+      "id": "rama14-june2027",
+      "title": {
+        "en": "RAMA’14: 14th Meeting on Mathematical Analysis and its Applications",
+        "fr": "RAMA’14 : 14e Rencontre d’analyse mathématique et applications",
+        "ar": "RAMA’14: الملتقى الرابع عشر للتحليل الرياضياتي وتطبيقاته"
+      },
+      "summary": {
+        "en": "Belhadj Bouchaib University of Aïn Témouchent will host RAMA’14 from 20 to 24 June 2027, under the high patronage of the Minister of Higher Education and Scientific Research. The meeting focuses on mathematical analysis and its applications. Researchers and doctoral students are invited to consult the conference website for registration, abstract submission and deadlines.",
+        "fr": "L’université Belhadj Bouchaib d’Aïn Témouchent accueillera RAMA’14 du 20 au 24 juin 2027, sous le haut patronage du ministre de l’Enseignement supérieur et de la Recherche scientifique. La rencontre porte sur l’analyse mathématique et ses applications. Les chercheurs et doctorants sont invités à consulter le site de la rencontre pour les inscriptions, la soumission des résumés et les dates limites.",
+        "ar": "تحتضن جامعة عين تموشنت بلحاج بوشعيب الملتقى الرابع عشر للتحليل الرياضياتي وتطبيقاته من 20 إلى 24 جوان 2027، تحت الرعاية السامية لوزير التعليم العالي والبحث العلمي. يُدعى الباحثون وطلبة الدكتوراه إلى الاطلاع على الموقع الرسمي للملتقى لمعرفة إجراءات التسجيل وإرسال الملخصات والآجال المحددة."
+      },
+      "url": "https://rama14.univ-temouchent.edu.dz/en/",
+      "source": "University of Aïn Témouchent",
+      "source_id": "university-events",
+      "published_at": "2026-12-11",
+      "categories": [
+        "university",
+        "conferences",
+        "science"
+      ],
+      "language": "en",
+      "event_start": "2027-06-20",
+      "event_end": "2027-06-24",
+      "source_checked_at": "2026-12-15",
+      "curated": true
+    },
+    {
       "id": "uat-subotica-2026",
       "title": {
         "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
