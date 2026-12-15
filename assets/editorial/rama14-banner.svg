@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title desc">
+  <title id="title">RAMA’14 — Mathematical Analysis and its Applications</title>
+  <desc id="desc">LMRiSE editorial graphic. Scientific meeting, 20–24 June 2027, Belhadj Bouchaib University, Aïn Témouchent, Algeria. Blue mathematical wave curves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e203b"/><stop offset="1" stop-color="#17476c"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2a7b94" stop-opacity=".42"/><stop offset="1" stop-color="#7ad6e2" stop-opacity=".76"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7ebad9" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <clipPath id="plot"><rect x="518" width="382" height="600"/></clipPath>
+    <path id="curve" d="M525 372 C590 372 648 54 704 54 S838 372 900 372" />
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <g clip-path="url(#plot)">
+    <rect x="518" width="382" height="600" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#wave)" stroke-width="2"><use href="#curve"/><use href="#curve" transform="translate(0 37.5)"/><use href="#curve" transform="translate(0 75)"/><use href="#curve" transform="translate(0 112.5)"/><use href="#curve" transform="translate(0 150)"/></g>
+    <path d="M525 300 Q620 176 712 300 T900 300" fill="none" stroke="#69c6d9" stroke-width="2" opacity=".36" stroke-dasharray="4 10"/>
+    <g fill="#99cedc" font-family="Georgia,serif" font-style="italic" font-size="29" opacity=".88"><text x="619" y="253">u(x,t)</text><text x="720" y="362">f(x)</text></g>
+  </g>
+  <path d="M58.5 121V445" stroke="#64d9cc" stroke-width="6" stroke-linecap="round"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="84" y="145" font-size="17" font-weight="700" letter-spacing="2.5" fill="#9ee4df">SCIENTIFIC MEETING</text>
+    <text x="80" y="249" font-size="86" font-weight="700" letter-spacing="-2.1" fill="#ffffff">RAMA’14</text>
+    <text x="85" y="295" font-size="25" font-weight="700" fill="#ffffff">Mathematical Analysis</text>
+    <text x="85" y="327" font-size="25" font-weight="700" fill="#ffffff">and its Applications</text>
+    <text x="85" y="391" font-size="30" font-weight="700" fill="#9cefe2">20–24 JUNE 2027</text>
+    <text x="85" y="429" font-size="20" fill="#dce9f2">Belhadj Bouchaib University</text>
+    <text x="85" y="457" font-size="20" fill="#dce9f2">Aïn Témouchent, Algeria</text>
+    <text x="85" y="540" font-size="13" font-weight="700" letter-spacing="1.1" fill="#b1cadc">LMRISE SCIENTIFIC NEWS · EDITORIAL GRAPHIC</text>
+  </g>
+</svg>

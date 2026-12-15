@@ -127,6 +127,7 @@
   function categories(item) {return (item.categories || []).filter(c=>categoryIds.includes(c) && c!=='all');}
   function categoryLabel(id) {return t().categories[categoryIds.indexOf(id)] || id;}
   function imageFor(item) {
+    if(item.id==='rama14-june2027') return {src:'assets/editorial/rama14-banner.svg',alt:localized(item.title)+' — '+formatDate(item.event_start)+' – '+formatDate(item.event_end),credit:'LMRiSE · '+t().illustration,kind:'illustration'};
     if(item.id==='mit-ai-scientists-dec2026') return {src:'assets/editorial/mit-ai-science.webp',alt:'Demis Hassabis and Sally Kornbluth in discussion at MIT',credit:'Steph Stevens / MIT News',kind:'photo'};
     if(item.id==='lmrise-workshop-dec2026') return {src:'assets/editorial/workshop-audience.webp',alt:'Participants at the LMRiSE scientific workshop',credit:t().workshopPhoto,kind:'photo'};
     if(categories(item).includes('funding')) return {src:'assets/univ-temouchent.png',alt:'University of Aïn Témouchent logo',credit:t().universityLogo,kind:'institution'};
@@ -207,6 +208,9 @@
     // Keep a verified current university opportunity visible on the front page.
     const feature=all.findIndex(item=>item.curated && categories(item).includes('funding') && date(item.deadline,true)>new Date());
     if(feature>0)all.unshift(all.splice(feature,1)[0]);
+    // Feature RAMA’14 while its conference dates are current; retain the usual funding priority otherwise.
+    const rama=all.findIndex(item=>item.id==='rama14-june2027' && item.curated && date(item.event_end || item.event_start,true)>=new Date());
+    if(rama>0)all.unshift(all.splice(rama,1)[0]);
     return all;
   }
   function renderFilters() {
