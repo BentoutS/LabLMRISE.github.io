@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title desc">
   <title id="title">RAMA’14 — Mathematical Analysis and its Applications</title>
-  <desc id="desc">LMRiSE editorial graphic. Scientific meeting, 20–24 June 2027, Belhadj Bouchaib University, Aïn Témouchent, Algeria. Blue mathematical wave curves.</desc>
+  <desc id="desc">LMRiSE editorial graphic. Scientific meeting, 20–24 June 2027, University of Ain Témouchent, Belhadj Bouchaib, Algeria. Blue mathematical wave curves.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0e203b"/><stop offset="1" stop-color="#17476c"/></linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2a7b94" stop-opacity=".42"/><stop offset="1" stop-color="#7ad6e2" stop-opacity=".76"/></linearGradient>
@@ -22,8 +22,8 @@
     <text x="85" y="295" font-size="25" font-weight="700" fill="#ffffff">Mathematical Analysis</text>
     <text x="85" y="327" font-size="25" font-weight="700" fill="#ffffff">and its Applications</text>
     <text x="85" y="391" font-size="30" font-weight="700" fill="#9cefe2">20–24 JUNE 2027</text>
-    <text x="85" y="429" font-size="20" fill="#dce9f2">Belhadj Bouchaib University</text>
-    <text x="85" y="457" font-size="20" fill="#dce9f2">Aïn Témouchent, Algeria</text>
+    <text x="85" y="429" font-size="20" fill="#dce9f2">University of Ain Témouchent,</text>
+    <text x="85" y="457" font-size="20" fill="#dce9f2">Belhadj Bouchaib · Algeria</text>
     <text x="85" y="540" font-size="13" font-weight="700" letter-spacing="1.1" fill="#b1cadc">LMRISE SCIENTIFIC NEWS · EDITORIAL GRAPHIC</text>
   </g>
 </svg>
