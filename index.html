@@ -521,6 +521,23 @@
 
 
 <link rel="stylesheet" href="assets/site.css?v=6d1f6cd5e5d7">
+<style>
+  #science-explorers{ padding: 72px 0; background: #f1f5fa; }
+  .explorer-grid{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .explorer-grid + h3{ margin-top: 32px; }
+  .explorer-heading{ margin-bottom: 14px; font-size: 1.25rem; }
+  .explorer-card{ display: flex; flex-direction: column; padding: 24px; background: white; border: 1px solid #dfe7f0; border-radius: 16px; }
+  .explorer-card h4{ font-size: 1.13rem; line-height: 1.35; color: #172d47; margin: 0 0 10px; }
+  .explorer-card p{ color: #40556c; line-height: 1.65; margin: 0 0 16px; }
+  .explorer-card a, .explorer-news, #quoteSource{ color: #234fa3; text-decoration: underline; text-underline-offset: 3px; }
+  .explorer-card a{ margin-top: auto; align-self: flex-start; font-size: .9rem; font-weight: 600; }
+  .explorer-news{ display: inline-block; margin-top: 24px; font-weight: 600; }
+  .quote-actions{ display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; margin-top: 12px; }
+  .quote-actions .btn{ padding: 8px 14px; font-size: .86rem; }
+  #quoteSource{ font-size: .86rem; }
+  @media(max-width: 880px){ .explorer-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media(max-width: 620px){ #science-explorers{ padding: 48px 0; } .explorer-grid{ grid-template-columns: 1fr; gap: 12px; } .explorer-card{ padding: 20px; } }
+</style>
 </head>
 <body>
 
@@ -570,7 +587,8 @@
     <div class="nav-links" id="mainNav">
       <a href="workshop.html" data-i18n="nav.workshop">Workshop</a>
       <a href="#mission" data-i18n="nav.mission">Mission</a>
-<a href="#news" data-i18n="nav.news">News</a>
+      <a href="#news" data-i18n="nav.news">News</a>
+      <a href="#science-explorers" data-i18n="explore.nav">Explore</a>
       <a href="#research-areas" data-i18n="nav.areas">Research Areas</a>
       <a href="#teams" data-i18n="nav.teams">Teams</a>
       <a href="#direction" data-i18n="nav.direction">Direction</a>
@@ -752,6 +770,52 @@
   <!-- ================= DAILY QUOTE ================= -->
   
 
+  <section id="science-explorers" aria-labelledby="explorer-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="explorer-title" data-i18n="explore.title">Explore science</h2>
+        <p data-i18n="explore.intro">Discover how astronomers study the universe and meet some of the researchers shaping artificial intelligence.</p>
+      </div>
+      <h3 class="explorer-heading" data-i18n="explore.universe">The universe</h3>
+      <div class="explorer-grid">
+        <article class="explorer-card">
+          <h4 data-i18n="explore.webb.title">How Webb sees the past</h4>
+          <p data-i18n="explore.webb.text">The universe is about 13.8 billion years old. Because light takes time to travel, Webb sees distant galaxies as they were billions of years ago. Its infrared instruments help observe light stretched to longer wavelengths by cosmic expansion.</p>
+          <a href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-does-webb-see-back-in-time/" data-i18n="explore.webb.link">NASA · Webb and lookback time</a>
+        </article>
+        <article class="explorer-card">
+          <h4 data-i18n="explore.dark.title">Dark matter and dark energy</h4>
+          <p data-i18n="explore.dark.text">Astronomers infer dark matter from gravity’s effects on visible objects and light. Dark energy is the name for whatever drives the accelerating expansion of the universe. The underlying nature of both remains unknown.</p>
+          <a href="https://science.nasa.gov/universe/glossary/" data-i18n="explore.dark.link">NASA · Universe glossary</a>
+        </article>
+        <article class="explorer-card">
+          <h4 data-i18n="explore.einstein.title">Albert Einstein and curved spacetime</h4>
+          <p data-i18n="explore.einstein.text">General relativity predicts that mass bends the path of light. Astronomers use this effect, called gravitational lensing, to magnify distant galaxies and infer where matter is concentrated.</p>
+          <a href="https://science.nasa.gov/universe/stories/quick-reads/how-gravity-warps-light/" data-i18n="explore.einstein.link">NASA · How gravity warps light</a>
+        </article>
+      </div>
+      <h3 class="explorer-heading" data-i18n="explore.ai">People shaping artificial intelligence</h3>
+      <div class="explorer-grid">
+        <article class="explorer-card">
+          <h4 data-i18n="explore.turing.title">Alan Turing and the imitation game</h4>
+          <p data-i18n="explore.turing.text">In 1950, Turing proposed a text-based test in which a person tries to distinguish a machine’s answers from a human’s. His paper framed the question of machine intelligence around behaviour that could be observed.</p>
+          <a href="https://academic.oup.com/mind/article/LIX/236/433/986238" data-i18n="explore.turing.link">Mind · Turing’s original paper</a>
+        </article>
+        <article class="explorer-card">
+          <h4 data-i18n="explore.li.title">Fei-Fei Li and ImageNet</h4>
+          <p data-i18n="explore.li.text">Li led the ImageNet project, which organised millions of labelled images. The ImageNet Challenge gave researchers a common benchmark for comparing how well their systems recognise objects.</p>
+          <a href="https://profiles.stanford.edu/fei-fei-li" data-i18n="explore.li.link">Stanford · Fei-Fei Li’s profile</a>
+        </article>
+        <article class="explorer-card">
+          <h4 data-i18n="explore.shades.title">Joy Buolamwini and Timnit Gebru</h4>
+          <p data-i18n="explore.shades.text">Their 2018 Gender Shades study found that three commercial systems for classifying gender from face images made more errors on darker-skinned women than on lighter-skinned men. Comparing error rates across groups revealed disparities that an overall average can hide.</p>
+          <a href="https://proceedings.mlr.press/v81/buolamwini18a.html" data-i18n="explore.shades.link">PMLR · Read Gender Shades</a>
+        </article>
+      </div>
+      <a class="explorer-news" href="#news" data-i18n="explore.news">See the latest science and AI news</a>
+    </div>
+  </section>
+
 <section class="lab-life" aria-labelledby="life-heading">
   <div class="wrap lab-life-grid">
     <div class="lab-life-photos"><img src="assets/editorial/workshop-audience.webp" alt="Participants attending the LMRiSE scientific workshop" width="800" height="533" loading="lazy"><img src="assets/editorial/workshop-group.webp" alt="Group photograph from the LMRiSE workshop archive" width="480" height="320" loading="lazy"></div>
@@ -762,16 +826,22 @@
 <section id="daily-quote">
     <div class="wrap">
       <div class="quote-panel">
-        <svg class="quote-mark"><use href="#i-quote"/></svg>
-        <p class="quote-text" id="quoteText">—</p>
-        <div class="quote-author-row">
-          <span class="quote-avatar" id="quoteAvatar">—</span>
-          <div>
-            <span class="quote-author" id="quoteAuthor">—</span>
-            <span class="quote-field" id="quoteField">—</span>
+        <svg class="quote-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="quote-text" id="quoteText" lang="en" dir="ltr">—</p>
+          <div class="quote-author-row">
+            <span class="quote-avatar" id="quoteAvatar" aria-hidden="true">—</span>
+            <div>
+              <bdi class="quote-author" id="quoteAuthor">—</bdi>
+              <span class="quote-field" id="quoteField">—</span>
+            </div>
           </div>
         </div>
         <span class="quote-caption" data-i18n="quote.caption">A new quote from science every day</span>
+        <div class="quote-actions">
+          <a id="quoteSource" hidden></a>
+          <button class="btn btn-ghost" type="button" id="quoteNext" data-i18n="quote.next">Next quote</button>
+        </div>
       </div>
     </div>
   </section>
@@ -1012,7 +1082,32 @@ const I18N = {
     "contact.phone": "Phone",
     "contact.website": "Website",
     "footer.copyright": "Laboratory for Multidisciplinary Research and Innovation in Sciences and Engineering — University of Ain Temouchent, Belhadj Bouchaib.",
-    "quote.caption": "A new quote from science every day"
+    "quote.caption": "A new quote from science every day",
+    "quote.next": "Next quote",
+    "explore.nav": "Explore",
+    "explore.title": "Explore science",
+    "explore.intro": "Discover how astronomers study the universe and meet some of the researchers shaping artificial intelligence.",
+    "explore.universe": "The universe",
+    "explore.webb.title": "How Webb sees the past",
+    "explore.webb.text": "The universe is about 13.8 billion years old. Because light takes time to travel, Webb sees distant galaxies as they were billions of years ago. Its infrared instruments help observe light stretched to longer wavelengths by cosmic expansion.",
+    "explore.webb.link": "NASA · Webb and lookback time",
+    "explore.dark.title": "Dark matter and dark energy",
+    "explore.dark.text": "Astronomers infer dark matter from gravity’s effects on visible objects and light. Dark energy is the name for whatever drives the accelerating expansion of the universe. The underlying nature of both remains unknown.",
+    "explore.dark.link": "NASA · Universe glossary",
+    "explore.einstein.title": "Albert Einstein and curved spacetime",
+    "explore.einstein.text": "General relativity predicts that mass bends the path of light. Astronomers use this effect, called gravitational lensing, to magnify distant galaxies and infer where matter is concentrated.",
+    "explore.einstein.link": "NASA · How gravity warps light",
+    "explore.ai": "People shaping artificial intelligence",
+    "explore.turing.title": "Alan Turing and the imitation game",
+    "explore.turing.text": "In 1950, Turing proposed a text-based test in which a person tries to distinguish a machine’s answers from a human’s. His paper framed the question of machine intelligence around behaviour that could be observed.",
+    "explore.turing.link": "Mind · Turing’s original paper",
+    "explore.li.title": "Fei-Fei Li and ImageNet",
+    "explore.li.text": "Li led the ImageNet project, which organised millions of labelled images. The ImageNet Challenge gave researchers a common benchmark for comparing how well their systems recognise objects.",
+    "explore.li.link": "Stanford · Fei-Fei Li’s profile",
+    "explore.shades.title": "Joy Buolamwini and Timnit Gebru",
+    "explore.shades.text": "Their 2018 Gender Shades study found that three commercial systems for classifying gender from face images made more errors on darker-skinned women than on lighter-skinned men. Comparing error rates across groups revealed disparities that an overall average can hide.",
+    "explore.shades.link": "PMLR · Read Gender Shades",
+    "explore.news": "See the latest science and AI news"
   },
   fr: {
     "nav.news": "Actualités",
@@ -1100,7 +1195,32 @@ const I18N = {
     "contact.phone": "Téléphone",
     "contact.website": "Site web",
     "footer.copyright": "Laboratoire de Recherche Multidisciplinaire et d'Innovation en Sciences et Ingénierie — Université de Ain Temouchent, Belhadj Bouchaib.",
-    "quote.caption": "Une nouvelle citation scientifique chaque jour"
+    "quote.caption": "Une nouvelle citation scientifique chaque jour",
+    "quote.next": "Citation suivante",
+    "explore.nav": "Découvrir",
+    "explore.title": "Explorer les sciences",
+    "explore.intro": "Découvrez comment les astronomes étudient l’Univers et rencontrez des scientifiques qui façonnent l’intelligence artificielle.",
+    "explore.universe": "L’Univers",
+    "explore.webb.title": "Comment Webb observe le passé",
+    "explore.webb.text": "L’Univers a environ 13,8 milliards d’années. Comme la lumière met du temps à nous parvenir, Webb observe des galaxies lointaines telles qu’elles étaient il y a des milliards d’années. Ses instruments infrarouges détectent une lumière dont la longueur d’onde a été étirée par l’expansion cosmique.",
+    "explore.webb.link": "NASA · Observer le passé avec Webb",
+    "explore.dark.title": "Matière noire et énergie sombre",
+    "explore.dark.text": "Les astronomes déduisent la présence de matière noire à partir des effets de la gravité sur les objets visibles et la lumière. L’énergie sombre désigne ce qui accélère l’expansion de l’Univers. La nature de ces deux phénomènes reste inconnue.",
+    "explore.dark.link": "NASA · Glossaire de l’Univers",
+    "explore.einstein.title": "Albert Einstein et la courbure de l’espace-temps",
+    "explore.einstein.text": "La relativité générale prédit que la masse dévie la trajectoire de la lumière. Les astronomes exploitent cet effet, appelé lentille gravitationnelle, pour grossir l’image de galaxies lointaines et repérer les concentrations de matière.",
+    "explore.einstein.link": "NASA · Comment la gravité dévie la lumière",
+    "explore.ai": "Des scientifiques qui façonnent l’intelligence artificielle",
+    "explore.turing.title": "Alan Turing et le jeu de l’imitation",
+    "explore.turing.text": "En 1950, Turing a proposé un test par écrit dans lequel une personne tente de distinguer les réponses d’une machine de celles d’un humain. Son article aborde ainsi l’intelligence des machines à partir d’un comportement observable.",
+    "explore.turing.link": "Mind · L’article original de Turing",
+    "explore.li.title": "Fei-Fei Li et ImageNet",
+    "explore.li.text": "Fei-Fei Li a dirigé le projet ImageNet, qui a rassemblé des millions d’images annotées. Le concours ImageNet a fourni un cadre commun pour comparer les performances des systèmes de reconnaissance d’objets.",
+    "explore.li.link": "Stanford · Profil de Fei-Fei Li",
+    "explore.shades.title": "Joy Buolamwini et Timnit Gebru",
+    "explore.shades.text": "Leur étude Gender Shades, publiée en 2018, a montré que trois systèmes commerciaux d’estimation du genre à partir d’images de visages se trompaient davantage pour les femmes à la peau plus foncée que pour les hommes à la peau plus claire. La comparaison des taux d’erreur par groupe a révélé des écarts qu’une moyenne globale peut masquer.",
+    "explore.shades.link": "PMLR · Lire l’étude Gender Shades",
+    "explore.news": "Voir les dernières actualités scientifiques et sur l’IA"
   },
   ar: {
     "nav.news": "الأخبار",
@@ -1188,7 +1308,32 @@ const I18N = {
     "contact.phone": "الهاتف",
     "contact.website": "الموقع الإلكتروني",
     "footer.copyright": "مخبر البحث المتعدد التخصصات للابتكار في العلوم والهندسة — جامعة عين تموشنت، بلحاج بوشعيب.",
-    "quote.caption": "اقتباس علمي جديد كل يوم"
+    "quote.caption": "اقتباس علمي جديد كل يوم",
+    "quote.next": "الاقتباس التالي",
+    "explore.nav": "استكشف",
+    "explore.title": "استكشف العلوم",
+    "explore.intro": "تعرّف على كيفية دراسة الفلكيين للكون، وعلى بعض الباحثين الذين يسهمون في تطوير الذكاء الاصطناعي.",
+    "explore.universe": "الكون",
+    "explore.webb.title": "كيف يرصد تلسكوب ويب الماضي؟",
+    "explore.webb.text": "يبلغ عمر الكون نحو 13.8 مليار سنة. ولأن الضوء يستغرق وقتًا ليصل إلينا، يرى تلسكوب ويب المجرّات البعيدة كما كانت قبل مليارات السنين. وتساعد أجهزته العاملة بالأشعة تحت الحمراء على رصد الضوء الذي زاد طوله الموجي بفعل تمدّد الكون.",
+    "explore.webb.link": "ناسا · رصد الماضي بتلسكوب ويب",
+    "explore.dark.title": "المادة المظلمة والطاقة المظلمة",
+    "explore.dark.text": "يستدلّ الفلكيون على وجود المادة المظلمة من آثار الجاذبية على الأجرام المرئية والضوء. أمّا الطاقة المظلمة فهي الاسم الذي يُطلق على ما يتسبّب في تسارع تمدّد الكون. ولا تزال طبيعة كلّ منهما مجهولة.",
+    "explore.dark.link": "ناسا · معجم مصطلحات الكون",
+    "explore.einstein.title": "ألبرت أينشتاين وانحناء الزمكان",
+    "explore.einstein.text": "تتنبّأ النسبية العامة بأن الكتلة تحرّف مسار الضوء. ويستخدم الفلكيون هذه الظاهرة، المعروفة بعدسة الجاذبية، لتكبير صور المجرّات البعيدة والاستدلال على مواضع تركز المادة.",
+    "explore.einstein.link": "ناسا · كيف تحني الجاذبية مسار الضوء؟",
+    "explore.ai": "باحثون يرسمون ملامح الذكاء الاصطناعي",
+    "explore.turing.title": "آلان تورينغ ولعبة المحاكاة",
+    "explore.turing.text": "اقترح تورينغ عام 1950 اختبارًا نصيًا يحاول فيه شخص التمييز بين إجابات آلة وإجابات إنسان. وهكذا طرح في مقاله سؤال ذكاء الآلات بالاستناد إلى سلوك يمكن ملاحظته.",
+    "explore.turing.link": "مجلة Mind · بحث تورينغ الأصلي",
+    "explore.li.title": "فاي فاي لي ومشروع ImageNet",
+    "explore.li.text": "قادت لي مشروع ImageNet، الذي نظّم ملايين الصور المصنّفة. وأتاح تحدّي ImageNet للباحثين معيارًا مشتركًا لمقارنة أداء أنظمتهم في التعرّف على الأشياء.",
+    "explore.li.link": "ستانفورد · نبذة عن فاي فاي لي",
+    "explore.shades.title": "جوي بولامويني وتيمنيت غيبرو",
+    "explore.shades.text": "أظهرت دراستهما Gender Shades عام 2018 أن ثلاثة أنظمة تجارية لتصنيف النوع الاجتماعي من صور الوجوه أخطأت مع النساء ذوات البشرة الأغمق أكثر مما أخطأت مع الرجال ذوي البشرة الأفتح. وكشفت مقارنة معدّلات الخطأ بين المجموعات عن فروق قد يخفيها المتوسط العام.",
+    "explore.shades.link": "وقائع أبحاث التعلّم الآلي · دراسة Gender Shades",
+    "explore.news": "تابع أحدث أخبار العلوم والذكاء الاصطناعي"
   }
 };
 
@@ -1210,21 +1355,20 @@ try { const saved = localStorage.getItem('mrise-lang'); if (['en','fr','ar'].inc
 // ==================================================================
 // ============ QUOTE OF THE DAY ============
 // ==================================================================
-// Historical quotes from science, changing automatically once per day
-// (deterministic by day-of-year, so every visitor sees the same one on a given day).
+// Advance once per UTC day, with optional browsing through the collection.
 const FIELD_LABELS = {
   en: { physicist: "Physicist", mathematician: "Mathematician", chemist: "Chemist", engineer: "Engineer", biologist: "Biologist",
         chemistPhysicist: "Chemist & Physicist", physicistMathematician: "Physicist & Mathematician",
         chemistBiologist: "Chemist & Biologist", mathEngineer: "Mathematician & Engineer",
-        compSciEngineer: "Computer Scientist & Engineer" },
+        compSciEngineer: "Computer Scientist & Engineer", astronomer: "Astronomer" },
   fr: { physicist: "Physicienne", mathematician: "Mathématicien", chemist: "Chimiste", engineer: "Ingénieur", biologist: "Biologiste",
         chemistPhysicist: "Chimiste et physicienne", physicistMathematician: "Physicien et mathématicien",
         chemistBiologist: "Chimiste et biologiste", mathEngineer: "Mathématicienne et ingénieure",
-        compSciEngineer: "Informaticienne et ingénieure" },
+        compSciEngineer: "Informaticienne et ingénieure", astronomer: "Astronome" },
   ar: { physicist: "فيزيائي", mathematician: "رياضياتي", chemist: "كيميائي", engineer: "مهندس", biologist: "عالم أحياء",
         chemistPhysicist: "كيميائية وفيزيائية", physicistMathematician: "فيزيائي ورياضياتي",
         chemistBiologist: "كيميائي وعالم أحياء", mathEngineer: "رياضياتية ومهندسة",
-        compSciEngineer: "عالمة حاسوب ومهندسة" }
+        compSciEngineer: "عالمة حاسوب ومهندسة", astronomer: "عالم فلك" }
 };
 
 const QUOTES = [
@@ -1236,7 +1380,7 @@ const QUOTES = [
   { text: "However difficult life may seem, there is always something you can do and succeed at.", author: "Stephen Hawking", field: "physicist" },
   { text: "If I have seen further, it is by standing on the shoulders of giants.", author: "Isaac Newton", field: "physicistMathematician" },
   { text: "The present is theirs; the future, for which I really worked, is mine.", author: "Nikola Tesla", field: "engineer" },
-  { text: "We can only see a short distance ahead, but we can see plenty there that needs to be done.", author: "Alan Turing", field: "mathematician" },
+  { text: "We can only see a short distance ahead, but we can see plenty there that needs to be done.", author: "Alan Turing", field: "mathematician", source: "https://academic.oup.com/mind/article/LIX/236/433/986238", sourceTitle: "Computing Machinery and Intelligence" },
   { text: "I would rather have questions that can't be answered than answers that can't be questioned.", author: "Richard Feynman", field: "physicist" },
   { text: "Nothing is too wonderful to be true, if it be consistent with the laws of nature.", author: "Michael Faraday", field: "chemistPhysicist" },
   { text: "Chance favors the prepared mind.", author: "Louis Pasteur", field: "chemistBiologist" },
@@ -1251,28 +1395,45 @@ const QUOTES = [
   { text: "The best material model of a cat is another, or preferably the same, cat.", author: "Norbert Wiener", field: "mathEngineer" },
   { text: "The eternal silence of these infinite spaces frightens me.", author: "Blaise Pascal", field: "physicistMathematician" },
   { text: "Nothing is lost, nothing is created, everything is transformed.", author: "Antoine Lavoisier", field: "chemist" },
-  { text: "In mathematics you don't understand things. You just get used to them.", author: "John von Neumann", field: "mathematician" }
+  { text: "In mathematics you don't understand things. You just get used to them.", author: "John von Neumann", field: "mathematician" },
+  { text: "Can machines think?", author: "Alan Turing", field: "mathematician", source: "https://academic.oup.com/mind/article/LIX/236/433/986238", sourceTitle: "Computing Machinery and Intelligence" },
+  { text: "That’s here. That’s home. That’s us.", author: "Carl Sagan", field: "astronomer", source: "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/", sourceTitle: "Pale Blue Dot · NASA" },
+  { text: "The first principle is that you must not fool yourself—and you are the easiest person to fool.", author: "Richard Feynman", field: "physicist", source: "https://calteches.library.caltech.edu/3043/", sourceTitle: "Cargo Cult Science · Caltech" },
+  { text: "My problem was to answer questions, and I did that to the best of my ability at all times.", author: "Katherine Johnson", field: "mathEngineer", source: "https://education.nationalgeographic.org/resource/nasa-trailblazer-katherine-johnson/", sourceTitle: "NASA Trailblazer: Katherine Johnson" },
+  { text: "Radioactivity, therefore, presented itself as an atomic property of uranium", author: "Pierre Curie", field: "physicist", source: "https://www.nobelprize.org/uploads/2018/06/pierre-curie-lecture.pdf#page=1", sourceTitle: "Nobel Lecture · 1905" }
 ];
 
+let quoteOffset = 0;
+
 function renderDailyQuote(){
-  const now = new Date();
-  const startOfYear = new Date(now.getFullYear(), 0, 0);
-  const dayOfYear = Math.floor((now - startOfYear) / 86400000);
-  const q = QUOTES[dayOfYear % QUOTES.length];
+  const utcDay = Math.floor(Date.now() / 86400000);
+  const q = QUOTES[(utcDay + quoteOffset) % QUOTES.length];
   const initials = q.author.split(' ').filter(Boolean).map(w => w[0]).join('').toUpperCase();
 
   const textEl = document.getElementById('quoteText');
   const authorEl = document.getElementById('quoteAuthor');
   const fieldEl = document.getElementById('quoteField');
   const avatarEl = document.getElementById('quoteAvatar');
-  if (!textEl) return;
+  const sourceEl = document.getElementById('quoteSource');
 
   textEl.textContent = '\u201c' + q.text + '\u201d';
   authorEl.textContent = q.author;
   fieldEl.textContent = (FIELD_LABELS[currentLang] && FIELD_LABELS[currentLang][q.field]) || q.field;
   avatarEl.textContent = initials;
+  sourceEl.hidden = !q.source;
+  if (q.source) {
+    sourceEl.href = q.source;
+    sourceEl.textContent = q.sourceTitle;
+  } else {
+    sourceEl.removeAttribute('href');
+    sourceEl.textContent = '';
+  }
 }
 
+document.getElementById('quoteNext').addEventListener('click', () => {
+  quoteOffset = (quoteOffset + 1) % QUOTES.length;
+  renderDailyQuote();
+});
 
 function applyTranslations(lang){
   currentLang = ['en','fr','ar'].includes(lang) ? lang : 'en';
