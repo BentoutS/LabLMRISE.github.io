@@ -108,6 +108,14 @@ html[lang="ar"] .kicker,html[lang="ar"] .count span,html[lang="ar"] .fact small,
 html[lang="ar"] .hero h1 em{font-style:normal}
 @media(max-width:900px){.links{display:none}.themes{grid-template-columns:1fr 1fr}.chairs,.coms{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:4px}.hero{padding-top:120px}.cta{padding:34px}}
 @media(max-width:520px){.themes{grid-template-columns:1fr}.count div{min-width:68px}.count b{font-size:26px}.logos img{height:50px;width:auto}}
+/* Keep the lab home link available when the workshop menu is hidden. */
+.ws-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.ws-home{display:inline-grid;place-items:center;flex:0 0 44px;width:44px;height:44px;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;color:var(--ink)}
+.ws-home:hover{color:var(--copper);border-color:currentColor}
+.ws-home:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+.ws-home span{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html{scroll-padding-block-start:100px}
+@media(max-width:520px){#hd nav{padding-inline:10px;gap:7px}.ws-brand,.ws-brand .logos{gap:6px}.ws-brand .logos img{height:clamp(32px,9vw,46px);max-width:45px}#hd .lang button{padding-inline:8px}html{scroll-padding-block-start:75px}}
 </style>
 
 <style id="programme-display">
@@ -251,8 +259,11 @@ html.ws-photo-open { overflow: hidden; }
 </head>
 <body>
 <header id="hd"><nav>
-  <div class="logos"><img data-logo="u" alt="University of Ain Temouchent"><img data-logo="l" alt="MRISE Lab"></div>
-  <div class="links"><a href="#photos"><span data-photo-text="nav">Photos</span></a><a href="#themes" data-i="thL"></a><a href="#programme" data-i="progH"></a><a href="#committees" data-i="comH"></a><a href="#contact" data-i="contact"></a><a href="https://bentouts.github.io/LabLMRISE.github.io/" data-i="back"></a></div>
+  <div class="ws-brand">
+    <a class="ws-home" href="./"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7M5 9v12h5v-6h4v6h5V9"/></svg><span data-i="home">Back to the LMRiSE homepage</span></a>
+    <div class="logos"><img data-logo="u" alt="University of Ain Temouchent"><img data-logo="l" alt="LMRiSE Lab"></div>
+  </div>
+  <div class="links"><a href="#photos"><span data-photo-text="nav">Photos</span></a><a href="#themes" data-i="thL"></a><a href="#programme" data-i="progH"></a><a href="#committees" data-i="comH"></a><a href="#contact" data-i="contact"></a></div>
   <div class="lang" id="lang"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">AR</button></div>
 </nav></header>
 <main>
@@ -479,6 +490,7 @@ document.getElementById('y').textContent=new Date().getFullYear();
 const T={
   "en": {
     "back": "← Back to lab site",
+    "home": "Back to the LMRiSE homepage",
     "edition": "WORKSHOP 2",
     "title": "Materials, polymers and <span class=\"acc\">formulations</span> for health and the environment",
     "lede": "A one-day meeting bringing together university researchers and industrial partners to discuss innovations in materials and polymers, and their applications in health and environment.",
@@ -562,6 +574,7 @@ const T={
   },
   "fr": {
     "back": "← Retour au site du laboratoire",
+    "home": "Retour à l’accueil de LMRiSE",
     "edition": "WORKSHOP 2",
     "title": "Matériaux, polymères et <span class=\"acc\">formulations</span> pour la santé et l'environnement",
     "lede": "Une journée réunissant chercheurs universitaires et partenaires industriels autour des innovations en matériaux et polymères, et de leurs applications dans les domaines de la santé et de l'environnement.",
@@ -645,6 +658,7 @@ const T={
   },
   "ar": {
     "back": "→ العودة إلى موقع المخبر",
+    "home": "العودة إلى الصفحة الرئيسية لمخبر LMRiSE",
     "edition": "الورشة 2",
     "title": "المواد والبوليمرات و<span class=\"acc\">التركيبات</span> من أجل الصحة والبيئة",
     "lede": "يوم علمي يجمع الباحثين الجامعيين والشركاء الصناعيين لمناقشة ابتكارات المواد والبوليمرات وتطبيقاتها في مجالي الصحة والبيئة.",
