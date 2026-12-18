@@ -521,6 +521,36 @@
 
 
 <link rel="stylesheet" href="assets/site.css?v=6d1f6cd5e5d7">
+<style id="lmrise-home-refresh">
+/* LMRiSE homepage palette and return-to-top control. */
+:root {
+  --lmrise-navy:#10233f;
+  --lmrise-blue:#234fc9;
+  --lmrise-teal:#076f70;
+  --lmrise-gold:#8b550b;
+  --text:var(--lmrise-navy);
+  --accent-violet:var(--lmrise-blue);
+  --accent-cyan:var(--lmrise-teal);
+}
+.hero { background:radial-gradient(ellipse at 90% 3%,#dff5f1 0,transparent 49%),linear-gradient(135deg,#fbfdff,#edf3ff 66%,#fbf5e8); }
+.hero h1 .acc,.hero-note strong,.fact .icon { color:var(--lmrise-blue); }
+.hero-kicker,.eyebrow,#news .eyebrow,.news-category { color:var(--lmrise-teal); }
+.hero .btn-primary { background:var(--lmrise-blue);color:#fff; }
+.hero .btn-primary:hover { background:#193da8; }
+.hero .btn-ghost { background:#ffffffb8;border-color:#aebfda;color:var(--lmrise-navy); }
+#news { background:linear-gradient(145deg,#edf4ff,#f4f9fc 55%,#ebf7f4); }
+#news-filters button.active { background:var(--lmrise-navy);border-color:var(--lmrise-navy);color:#fff; }
+#research-areas { background:#f0f8f7; }
+#contact { background:linear-gradient(120deg,#10233f,#16414f); }
+.hero-note { border-inline-start:3px solid #d9a54b; }
+.lmrise-top[hidden] { display:none; }
+.lmrise-top { position:fixed;z-index:15;inset-inline-end:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));inset-block-end:max(14px,env(safe-area-inset-bottom));display:grid;place-items:center;width:48px;height:48px;border:1px solid #ffffff70;border-radius:14px;background:var(--lmrise-navy);color:#fff;box-shadow:0 5px 18px #10233f35; }
+.lmrise-top:hover { background:var(--lmrise-blue);color:#fff; }
+.lmrise-top:focus-visible { outline:3px solid var(--lmrise-blue);outline-offset:4px; }
+.lmrise-sr-only { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap; }
+.footer-extra .lmrise-footer-top { display:inline-block;margin-inline-start:1rem;color:var(--lmrise-teal);text-decoration:underline; }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
 <style>
   #science-explorers{ padding: 72px 0; background: #f1f5fa; }
   .explorer-grid{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
@@ -603,7 +633,7 @@
   </nav>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <!-- ================= HERO ================= -->
   <section class="hero">
@@ -975,8 +1005,19 @@
 
 
   </div>
-<div class="footer-extra"><a href="credits.html" data-i18n="footer.credits">Images &amp; sources</a></div>
+<div class="footer-extra"><a href="credits.html" data-i18n="footer.credits">Images &amp; sources</a><a class="lmrise-footer-top" href="#top" data-i18n="nav.backTop">Back to top</a></div>
 </footer>
+<a class="lmrise-top" id="lmrise-back-top" href="#top" hidden><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V5m-6 6 6-6 6 6"/></svg><span class="lmrise-sr-only" data-i18n="nav.backTop">Back to top</span></a>
+<script>
+(() => {
+  const link = document.getElementById('lmrise-back-top');
+  const sync = () => { link.hidden = window.scrollY <= Math.min(500, window.innerHeight * .65); };
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync, { passive: true });
+  window.addEventListener('pageshow', sync);
+  sync();
+})();
+</script>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
@@ -997,6 +1038,7 @@ fetch('https://mrise-lab.goatcounter.com/counter/TOTAL.json')
 // ==================================================================
 const I18N = {
   en: {
+    "nav.backTop": "Back to top",
     "nav.news": "News",
     "news.title": "Scientific News & Opportunities",
     "news.intro": "Latest headlines from external sources. Follow the original links to verify details.",
@@ -1110,6 +1152,7 @@ const I18N = {
     "explore.news": "See the latest science and AI news"
   },
   fr: {
+    "nav.backTop": "Retour en haut",
     "nav.news": "Actualités",
     "news.title": "Actualités scientifiques et opportunités",
     "news.intro": "Titres issus de sources externes. Consultez les liens originaux pour vérifier les détails.",
@@ -1223,6 +1266,7 @@ const I18N = {
     "explore.news": "Voir les dernières actualités scientifiques et sur l’IA"
   },
   ar: {
+    "nav.backTop": "العودة إلى أعلى الصفحة",
     "nav.news": "الأخبار",
     "news.title": "الأخبار العلمية والفرص",
     "news.intro": "عناوين من مصادر خارجية. يرجى مراجعة الروابط الأصلية للتحقق من التفاصيل.",
