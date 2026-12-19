@@ -1002,6 +1002,9 @@
       <strong>LMRiSE</strong>
     </div>
     <p>© <span id="year"></span> <span data-i18n="footer.copyright">Laboratory for Multidisciplinary Research and Innovation in Sciences and Engineering — University of Ain Temouchent, Belhadj Bouchaib.</span></p>
+    <div class="visitor-stats">
+      <img id="lmrise-home-views" width="145" height="20" alt="Homepage views" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" hidden>
+    </div>
 
 
   </div>
@@ -1022,16 +1025,12 @@
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Option 2: pull the live total from GoatCounter's public counter endpoint.
-// Does nothing (fails silently) until you've completed the setup steps below.
-fetch('https://mrise-lab.goatcounter.com/counter/TOTAL.json')
-  .then(r => r.ok ? r.json() : null)
-  .then(data => {
-    if (data && data.count) {
-      document.getElementById('gcTotal').textContent = data.count + ' total visits';
-    }
-  })
-  .catch(() => { /* GoatCounter not configured yet — badge above still works */ });
+// Show the shared page-view count only after the badge loads.
+{
+  const badge = document.getElementById('lmrise-home-views');
+  badge.addEventListener('load', () => { badge.hidden = false; }, { once: true });
+  badge.src = 'https://hits.sh/bentouts.github.io/LabLMRISE.github.io.svg?view=total&label=Homepage%20views&labelColor=182c4f&color=087f88';
+}
 
 // ==================================================================
 // ============ TRANSLATIONS (EN / FR / AR) ============
