@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:26:24Z",
-  "last_success_at": "2026-12-22T14:26:24Z",
+  "generated_at": "2026-12-22T23:23:56Z",
+  "last_success_at": "2026-12-22T23:23:56Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-22T14:26:24Z",
-      "last_checked": "2026-12-22T14:26:24Z",
+      "last_success_at": "2026-12-22T23:23:56Z",
+      "last_checked": "2026-12-22T23:23:56Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,21 @@
     }
   ],
   "items": [
+    {
+      "id": "bc00551f48e646dd",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-22",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "253530a76ce893de",
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
@@ -195,21 +210,6 @@
       "source_id": "nasa-science",
       "published_at": "2026-12-10",
       "categories": [
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "f2c9b733f7560e35",
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-09",
-      "categories": [
-        "ai",
         "science"
       ],
       "language": "en"
