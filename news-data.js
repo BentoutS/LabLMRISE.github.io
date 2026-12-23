@@ -1,14 +1,14 @@
 window.LMRISE_NEWS = {
   "schema_version": 2,
-  "generated_at": "2026-12-23T14:10:38Z",
-  "last_success_at": "2026-12-23T14:10:38Z",
+  "generated_at": "2026-12-23T23:20:20Z",
+  "last_success_at": "2026-12-23T23:20:20Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@ window.LMRISE_NEWS = {
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@ window.LMRISE_NEWS = {
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@ window.LMRISE_NEWS = {
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@ window.LMRISE_NEWS = {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@ window.LMRISE_NEWS = {
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-23T14:10:38Z",
-      "last_checked": "2026-12-23T14:10:38Z",
+      "last_success_at": "2026-12-23T23:20:20Z",
+      "last_checked": "2026-12-23T23:20:20Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,21 @@ window.LMRISE_NEWS = {
     }
   ],
   "items": [
+    {
+      "id": "88635918003d7bd6",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "summary": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-23",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "bc00551f48e646dd",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
@@ -184,21 +199,6 @@ window.LMRISE_NEWS = {
       "event_end": "2027-06-24",
       "source_checked_at": "2026-12-15",
       "curated": true
-    },
-    {
-      "id": "fc1290c87b37f21e",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-10",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
     },
     {
       "id": "cbae37685b7b75d9",
