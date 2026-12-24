@@ -1,14 +1,14 @@
 window.LMRISE_NEWS = {
   "schema_version": 2,
-  "generated_at": "2026-12-24T06:29:24Z",
-  "last_success_at": "2026-12-24T06:29:24Z",
+  "generated_at": "2026-12-24T19:01:42Z",
+  "last_success_at": "2026-12-24T19:01:42Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@ window.LMRISE_NEWS = {
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@ window.LMRISE_NEWS = {
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@ window.LMRISE_NEWS = {
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@ window.LMRISE_NEWS = {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@ window.LMRISE_NEWS = {
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-24T06:29:24Z",
-      "last_checked": "2026-12-24T06:29:24Z",
+      "last_success_at": "2026-12-24T19:01:42Z",
+      "last_checked": "2026-12-24T19:01:42Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,21 @@ window.LMRISE_NEWS = {
     }
   ],
   "items": [
+    {
+      "id": "a5cd8b4c35bb8569",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-24",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "88635918003d7bd6",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
@@ -152,21 +167,6 @@ window.LMRISE_NEWS = {
       "source": "MIT News",
       "source_id": "mit-ai",
       "published_at": "2026-12-17",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "aaecc70a8be937eb",
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-14",
       "categories": [
         "ai",
         "science"
