@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T05:47:49Z",
-  "last_success_at": "2026-12-26T05:47:49Z",
+  "generated_at": "2026-12-26T06:20:31Z",
+  "last_success_at": "2026-12-26T06:20:31Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
+      "last_success_at": "2026-12-26T06:20:31Z",
+      "last_checked": "2026-12-26T06:20:31Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
+      "last_success_at": "2026-12-26T06:20:31Z",
+      "last_checked": "2026-12-26T06:20:31Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
+      "last_success_at": "2026-12-26T06:20:31Z",
+      "last_checked": "2026-12-26T06:20:31Z",
       "status": "ok",
       "count": 1
     },
@@ -35,16 +35,17 @@
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
       "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
-      "status": "ok",
-      "count": 4
+      "last_checked": "2026-12-26T06:20:31Z",
+      "status": "error",
+      "error": "URLError: <urlopen error timed out>",
+      "count": 1
     },
     {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
+      "last_success_at": "2026-12-26T06:20:31Z",
+      "last_checked": "2026-12-26T06:20:31Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +53,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T05:47:49Z",
+      "last_success_at": "2026-12-26T06:20:31Z",
+      "last_checked": "2026-12-26T06:20:31Z",
       "status": "ok",
       "count": 6
     },
@@ -215,29 +216,6 @@
       "language": "en"
     },
     {
-      "id": "mesrs-cnec-31-dec2026",
-      "title": {
-        "en": "MESRS revises the schedule for the 31st permanent researcher evaluation",
-        "fr": "MESRS : calendrier révisé de la 31e session d’évaluation des chercheurs permanents",
-        "ar": "وزارة التعليم العالي تعدّل رزنامة الدورة الـ31 لتقييم الباحثين الدائمين"
-      },
-      "summary": {
-        "en": "The ministry extended the evaluation period through 17 December. Initial results are due on 21 December; appeals may be lodged on the platform from 21 to 24 December. Final results after appeals are scheduled for 31 December 2026.",
-        "fr": "Le ministère prolonge l’évaluation des dossiers jusqu’au 17 décembre. Les premiers résultats sont prévus le 21 décembre. Les recours pourront être déposés sur la plateforme du 21 au 24 décembre, avant la publication des résultats définitifs le 31 décembre 2026.",
-        "ar": "مددت الوزارة فترة تقييم الملفات إلى غاية 17 ديسمبر. تُعلَن النتائج الأولية يوم 21 ديسمبر، وتُودَع الطعون عبر المنصة من 21 إلى 24 ديسمبر. وتُعلَن النتائج النهائية بعد الطعون يوم 31 ديسمبر 2026."
-      },
-      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
-      "source": "MESRS Algeria",
-      "source_id": "mesrs",
-      "published_at": "2026-12-08",
-      "categories": [
-        "mesrs"
-      ],
-      "language": "fr",
-      "source_checked_at": "2026-12-09",
-      "curated": true
-    },
-    {
       "id": "nasa-congo-fire-dec2026",
       "title": {
         "en": "Satellite observations help investigate fire risks in the Congo Basin",
@@ -261,6 +239,29 @@
       "curated": true
     },
     {
+      "id": "mesrs-cnec-31-dec2026",
+      "title": {
+        "en": "MESRS revises the schedule for the 31st permanent researcher evaluation",
+        "fr": "MESRS : calendrier révisé de la 31e session d’évaluation des chercheurs permanents",
+        "ar": "وزارة التعليم العالي تعدّل رزنامة الدورة الـ31 لتقييم الباحثين الدائمين"
+      },
+      "summary": {
+        "en": "The ministry extended the evaluation period through 17 December. Initial results are due on 21 December; appeals may be lodged on the platform from 21 to 24 December. Final results after appeals are scheduled for 31 December 2026.",
+        "fr": "Le ministère prolonge l’évaluation des dossiers jusqu’au 17 décembre. Les premiers résultats sont prévus le 21 décembre. Les recours pourront être déposés sur la plateforme du 21 au 24 décembre, avant la publication des résultats définitifs le 31 décembre 2026.",
+        "ar": "مددت الوزارة فترة تقييم الملفات إلى غاية 17 ديسمبر. تُعلَن النتائج الأولية يوم 21 ديسمبر، وتُودَع الطعون عبر المنصة من 21 إلى 24 ديسمبر. وتُعلَن النتائج النهائية بعد الطعون يوم 31 ديسمبر 2026."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-trente-et-unieme-31-session-de-la-commission-nationale-devaluation-des-chercheurs-permanents",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-08",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "source_checked_at": "2026-12-09",
+      "curated": true
+    },
+    {
       "id": "mit-ai-scientists-dec2026",
       "title": {
         "en": "What changes for scientists as AI becomes more capable?",
@@ -281,6 +282,34 @@
         "science"
       ],
       "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "uat-subotica-2026",
+      "title": {
+        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
+        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
+        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
+      },
+      "summary": {
+        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
+        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
+        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
+      "aliases": [
+        "https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"
+      ],
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-12-03",
+      "categories": [
+        "funding",
+        "university"
+      ],
+      "language": "ar",
+      "deadline": "2026-12-10T23:00:00+01:00",
       "source_checked_at": "2026-12-08",
       "curated": true
     },
@@ -330,34 +359,6 @@
       "language": "fr",
       "deadline": "2026-12-31",
       "source_checked_at": "2026-12-09",
-      "curated": true
-    },
-    {
-      "id": "uat-subotica-2026",
-      "title": {
-        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
-        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
-        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
-      },
-      "summary": {
-        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
-        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
-        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
-      },
-      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
-      "aliases": [
-        "https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"
-      ],
-      "source": "University of Aïn Témouchent",
-      "source_id": "university",
-      "published_at": "2026-12-03",
-      "categories": [
-        "funding",
-        "university"
-      ],
-      "language": "ar",
-      "deadline": "2026-12-10T23:00:00+01:00",
-      "source_checked_at": "2026-12-08",
       "curated": true
     },
     {
