@@ -1,14 +1,14 @@
 window.LMRISE_NEWS = {
   "schema_version": 2,
-  "generated_at": "2026-12-26T06:20:31Z",
-  "last_success_at": "2026-12-26T06:20:31Z",
+  "generated_at": "2026-12-26T13:34:42Z",
+  "last_success_at": "2026-12-26T13:34:42Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-26T06:20:31Z",
-      "last_checked": "2026-12-26T06:20:31Z",
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@ window.LMRISE_NEWS = {
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-26T06:20:31Z",
-      "last_checked": "2026-12-26T06:20:31Z",
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@ window.LMRISE_NEWS = {
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-26T06:20:31Z",
-      "last_checked": "2026-12-26T06:20:31Z",
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
       "status": "ok",
       "count": 1
     },
@@ -34,18 +34,17 @@ window.LMRISE_NEWS = {
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-26T05:47:49Z",
-      "last_checked": "2026-12-26T06:20:31Z",
-      "status": "error",
-      "error": "URLError: \u003curlopen error timed out>",
-      "count": 1
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
+      "status": "ok",
+      "count": 4
     },
     {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-26T06:20:31Z",
-      "last_checked": "2026-12-26T06:20:31Z",
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
       "status": "ok",
       "count": 6
     },
@@ -53,8 +52,8 @@ window.LMRISE_NEWS = {
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-26T06:20:31Z",
-      "last_checked": "2026-12-26T06:20:31Z",
+      "last_success_at": "2026-12-26T13:34:42Z",
+      "last_checked": "2026-12-26T13:34:42Z",
       "status": "ok",
       "count": 6
     },
@@ -216,29 +215,6 @@ window.LMRISE_NEWS = {
       "language": "en"
     },
     {
-      "id": "nasa-congo-fire-dec2026",
-      "title": {
-        "en": "Satellite observations help investigate fire risks in the Congo Basin",
-        "fr": "Les satellites au service de l’étude des incendies dans le bassin du Congo",
-        "ar": "رصد الأقمار الصناعية يدعم دراسة مخاطر الحرائق في حوض الكونغو"
-      },
-      "summary": {
-        "en": "A NASA-supported study examines how agricultural burning, forest clearing and changing climate conditions could affect fire risk in the Congo Basin. Researchers discuss combining satellite measurements with field observations and local knowledge to better monitor threats to these carbon-rich tropical forests.",
-        "fr": "Une étude soutenue par la NASA examine l’effet des brûlis agricoles, du défrichement et du climat sur les risques d’incendie dans le bassin du Congo. Elle propose de combiner observations satellitaires, mesures de terrain et connaissances locales pour mieux surveiller ces forêts tropicales riches en carbone.",
-        "ar": "تبحث دراسة بدعم من ناسا تأثير الحرق الزراعي وإزالة الغابات وتغير المناخ في مخاطر الحرائق بحوض الكونغو. ويناقش الباحثون الجمع بين قياسات الأقمار الصناعية والرصد الميداني والمعارف المحلية لتحسين متابعة الأخطار التي تهدد هذه الغابات الاستوائية الغنية بالكربون."
-      },
-      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest",
-      "source": "NASA Science",
-      "source_id": "nasa-science",
-      "published_at": "2026-12-08",
-      "categories": [
-        "science"
-      ],
-      "language": "en",
-      "source_checked_at": "2026-12-08",
-      "curated": true
-    },
-    {
       "id": "mesrs-cnec-31-dec2026",
       "title": {
         "en": "MESRS revises the schedule for the 31st permanent researcher evaluation",
@@ -262,6 +238,29 @@ window.LMRISE_NEWS = {
       "curated": true
     },
     {
+      "id": "nasa-congo-fire-dec2026",
+      "title": {
+        "en": "Satellite observations help investigate fire risks in the Congo Basin",
+        "fr": "Les satellites au service de l’étude des incendies dans le bassin du Congo",
+        "ar": "رصد الأقمار الصناعية يدعم دراسة مخاطر الحرائق في حوض الكونغو"
+      },
+      "summary": {
+        "en": "A NASA-supported study examines how agricultural burning, forest clearing and changing climate conditions could affect fire risk in the Congo Basin. Researchers discuss combining satellite measurements with field observations and local knowledge to better monitor threats to these carbon-rich tropical forests.",
+        "fr": "Une étude soutenue par la NASA examine l’effet des brûlis agricoles, du défrichement et du climat sur les risques d’incendie dans le bassin du Congo. Elle propose de combiner observations satellitaires, mesures de terrain et connaissances locales pour mieux surveiller ces forêts tropicales riches en carbone.",
+        "ar": "تبحث دراسة بدعم من ناسا تأثير الحرق الزراعي وإزالة الغابات وتغير المناخ في مخاطر الحرائق بحوض الكونغو. ويناقش الباحثون الجمع بين قياسات الأقمار الصناعية والرصد الميداني والمعارف المحلية لتحسين متابعة الأخطار التي تهدد هذه الغابات الاستوائية الغنية بالكربون."
+      },
+      "url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest",
+      "source": "NASA Science",
+      "source_id": "nasa-science",
+      "published_at": "2026-12-08",
+      "categories": [
+        "science"
+      ],
+      "language": "en",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
       "id": "mit-ai-scientists-dec2026",
       "title": {
         "en": "What changes for scientists as AI becomes more capable?",
@@ -282,34 +281,6 @@ window.LMRISE_NEWS = {
         "science"
       ],
       "language": "en",
-      "source_checked_at": "2026-12-08",
-      "curated": true
-    },
-    {
-      "id": "uat-subotica-2026",
-      "title": {
-        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
-        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
-        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
-      },
-      "summary": {
-        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
-        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
-        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
-      },
-      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
-      "aliases": [
-        "https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"
-      ],
-      "source": "University of Aïn Témouchent",
-      "source_id": "university",
-      "published_at": "2026-12-03",
-      "categories": [
-        "funding",
-        "university"
-      ],
-      "language": "ar",
-      "deadline": "2026-12-10T23:00:00+01:00",
       "source_checked_at": "2026-12-08",
       "curated": true
     },
@@ -359,6 +330,34 @@ window.LMRISE_NEWS = {
       "language": "fr",
       "deadline": "2026-12-31",
       "source_checked_at": "2026-12-09",
+      "curated": true
+    },
+    {
+      "id": "uat-subotica-2026",
+      "title": {
+        "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
+        "fr": "Mobilité Erasmus+ à Subotica : candidatures jusqu’au 10 décembre",
+        "ar": "منح إيراسموس+ نحو سوبوتيكا: الترشح إلى غاية 10 ديسمبر"
+      },
+      "summary": {
+        "en": "The university has announced Erasmus+ mobility to Subotica Tech in Serbia for second-year Master’s students in computer science. Applications require academic documents, a passport, an English CV and motivation letter, and evidence of English proficiency. The deadline is 10 December at 23:00.",
+        "fr": "L’université annonce une mobilité Erasmus+ vers Subotica Tech, en Serbie, destinée aux étudiants de Master 2 en informatique. Le dossier comprend notamment les pièces universitaires, un passeport, un CV et une lettre de motivation en anglais. Échéance : 10 décembre à 23 h.",
+        "ar": "تعلن الجامعة عن منح تنقل ضمن إيراسموس+ نحو كلية العلوم التطبيقية بسوبوتيكا في صربيا، لفائدة طلبة السنة الثانية ماستر في الإعلام الآلي. يشمل الملف وثائق جامعية وجواز سفر وسيرة ذاتية ورسالة تحفيزية بالإنجليزية وإثبات الكفاءة اللغوية. آخر أجل: 10 ديسمبر، الساعة 23:00."
+      },
+      "url": "https://www.univ-temouchent.edu.dz/actuality/6b111cdd82e83",
+      "aliases": [
+        "https://www.univ-temouchent.edu.dz/actuality/6b111c2210236"
+      ],
+      "source": "University of Aïn Témouchent",
+      "source_id": "university",
+      "published_at": "2026-12-03",
+      "categories": [
+        "funding",
+        "university"
+      ],
+      "language": "ar",
+      "deadline": "2026-12-10T23:00:00+01:00",
+      "source_checked_at": "2026-12-08",
       "curated": true
     },
     {
