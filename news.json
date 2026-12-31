@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T06:57:46Z",
-  "last_success_at": "2026-12-31T06:57:46Z",
+  "generated_at": "2026-12-31T20:01:35Z",
+  "last_success_at": "2026-12-31T20:01:35Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-31T06:57:46Z",
-      "last_checked": "2026-12-31T06:57:46Z",
+      "last_success_at": "2026-12-31T20:01:35Z",
+      "last_checked": "2026-12-31T20:01:35Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,50 @@
     }
   ],
   "items": [
+    {
+      "id": "d701edf710c15ba7",
+      "title": "Arrêté n° 2081 du 30 décembre 2026 portant ouverture d’un concours sur épreuves en vue de l’accès au grade de maître de conférences hospitalo-universitaire, classe A",
+      "summary": "Arrêté n° 2081 du 30 décembre 2026 portant ouverture d’un concours sur épreuves en",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/12/arrete-n-8081-du-30-decembre-2026-portant-ouverture-dun-concours-sur-epreuves-en-vue-de-lacces-au-grade-de-maitre-de-conferences-hospitalo-universitaire-classe-a",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-31",
+      "categories": [
+        "mesrs",
+        "conferences"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "928764885be0b918",
+      "title": "Arrêté n° 2080 du 30 décembre 2026 portant ouverture d’un concours sur titres et travaux en vue de l’accès au grade de professeur hospitalo-universitaire",
+      "summary": "Arrêté n° 2080 du 30 décembre 2026 portant ouverture d’un concours sur titres et",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/12/arrete-n-2080-du-30-decembre-2026-portant-ouverture-dun-concours-sur-titres-et-travaux-en-vue-de-lacces-au-grade-de-professeur-hospitalo-universitaire",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-31",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
+    },
+    {
+      "id": "50dd9c0c8210964b",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News",
+      "source_id": "mit-ai",
+      "published_at": "2026-12-31",
+      "categories": [
+        "ai",
+        "science"
+      ],
+      "language": "en"
+    },
     {
       "id": "a5cd8b4c35bb8569",
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -152,21 +196,6 @@
       "source": "MIT News",
       "source_id": "mit-ai",
       "published_at": "2026-12-18",
-      "categories": [
-        "ai",
-        "science"
-      ],
-      "language": "en"
-    },
-    {
-      "id": "b1fba7af952dba66",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware…",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source": "MIT News",
-      "source_id": "mit-ai",
-      "published_at": "2026-12-17",
       "categories": [
         "ai",
         "science"
@@ -309,30 +338,6 @@
       "curated": true
     },
     {
-      "id": "mesrs-cun-55-dec2026",
-      "title": {
-        "en": "MESRS announces the 55th National University Commission session",
-        "fr": "MESRS : ouverture de la 55e session de la Commission universitaire nationale",
-        "ar": "وزارة التعليم العالي تعلن افتتاح الدورة الـ55 للجنة الجامعية الوطنية"
-      },
-      "summary": {
-        "en": "Applications for the 55th session can be filed through PROGRÈS from 12 to 31 December 2026. The ministry’s announcement provides the eligibility criteria, assessment grid and activity report template. Initial results are scheduled for 4 February 2027.",
-        "fr": "Les dossiers de candidature à la 55e session sont à déposer via PROGRÈS du 12 au 31 décembre 2026. Le ministère fournit les conditions, la grille d’évaluation et le modèle de rapport d’activités. Les premiers résultats sont prévus le 4 février 2027.",
-        "ar": "تُودَع ملفات الترشح للدورة الـ55 عبر منصة PROGRÈS من 12 إلى 31 ديسمبر 2026. ويتيح إعلان الوزارة شروط الترشح وشبكة التقييم ونموذج تقرير النشاط. ومن المقرر إعلان النتائج الأولية في 4 فبراير 2027."
-      },
-      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-53-session-de-la-commission-universitaire-nationale",
-      "source": "MESRS Algeria",
-      "source_id": "mesrs",
-      "published_at": "2026-12-03",
-      "categories": [
-        "mesrs"
-      ],
-      "language": "fr",
-      "deadline": "2026-12-31",
-      "source_checked_at": "2026-12-09",
-      "curated": true
-    },
-    {
       "id": "uat-subotica-2026",
       "title": {
         "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
@@ -358,6 +363,30 @@
       "language": "ar",
       "deadline": "2026-12-10T23:00:00+01:00",
       "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mesrs-cun-55-dec2026",
+      "title": {
+        "en": "MESRS announces the 55th National University Commission session",
+        "fr": "MESRS : ouverture de la 55e session de la Commission universitaire nationale",
+        "ar": "وزارة التعليم العالي تعلن افتتاح الدورة الـ55 للجنة الجامعية الوطنية"
+      },
+      "summary": {
+        "en": "Applications for the 55th session can be filed through PROGRÈS from 12 to 31 December 2026. The ministry’s announcement provides the eligibility criteria, assessment grid and activity report template. Initial results are scheduled for 4 February 2027.",
+        "fr": "Les dossiers de candidature à la 55e session sont à déposer via PROGRÈS du 12 au 31 décembre 2026. Le ministère fournit les conditions, la grille d’évaluation et le modèle de rapport d’activités. Les premiers résultats sont prévus le 4 février 2027.",
+        "ar": "تُودَع ملفات الترشح للدورة الـ55 عبر منصة PROGRÈS من 12 إلى 31 ديسمبر 2026. ويتيح إعلان الوزارة شروط الترشح وشبكة التقييم ونموذج تقرير النشاط. ومن المقرر إعلان النتائج الأولية في 4 فبراير 2027."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/ouverture-de-la-53-session-de-la-commission-universitaire-nationale",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "deadline": "2026-12-31",
+      "source_checked_at": "2026-12-09",
       "curated": true
     },
     {
@@ -660,20 +689,6 @@
       ],
       "language": "fr",
       "event_start": "2026-10-27"
-    },
-    {
-      "id": "bc5b7ac92ce4b388",
-      "title": "RAPPEL: Projet de la grille d’évaluation pour la promotion au grade de Professeur",
-      "summary": "pour la promotion au grade de Professeur RAPPEL: Projet de la grille d’évaluation pour la",
-      "summary_kind": "publisher_excerpt",
-      "url": "https://www.mesrs.dz/fr/2026/10/projet-de-la-grille-devaluation-pour-la-promotion-au-grade-de-professeur",
-      "source": "MESRS Algeria",
-      "source_id": "mesrs",
-      "published_at": "2026-10-18",
-      "categories": [
-        "mesrs"
-      ],
-      "language": "fr"
     },
     {
       "id": "unesco-ai-ethics-dec2026",
