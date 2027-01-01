@@ -1,14 +1,14 @@
 window.LMRISE_NEWS = {
   "schema_version": 2,
-  "generated_at": "2026-12-31T20:01:35Z",
-  "last_success_at": "2026-12-31T20:01:35Z",
+  "generated_at": "2027-01-01T07:22:19Z",
+  "last_success_at": "2027-01-01T07:22:19Z",
   "sources": [
     {
       "id": "university",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/actuality",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 6
     },
@@ -16,8 +16,8 @@ window.LMRISE_NEWS = {
       "id": "university-events",
       "name": "University of Aïn Témouchent",
       "url": "https://www.univ-temouchent.edu.dz/event",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 4
     },
@@ -25,8 +25,8 @@ window.LMRISE_NEWS = {
       "id": "fst",
       "name": "Faculty of Science and Technology, Aïn Témouchent",
       "url": "https://fst.univ-temouchent.edu.dz/",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 1
     },
@@ -34,8 +34,8 @@ window.LMRISE_NEWS = {
       "id": "mesrs",
       "name": "MESRS Algeria",
       "url": "https://www.mesrs.dz/fr/actualites/",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 4
     },
@@ -43,8 +43,8 @@ window.LMRISE_NEWS = {
       "id": "mit-ai",
       "name": "MIT News",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 6
     },
@@ -52,8 +52,8 @@ window.LMRISE_NEWS = {
       "id": "nasa-science",
       "name": "NASA Science",
       "url": "https://science.nasa.gov/blogs/science-news/feed/",
-      "last_success_at": "2026-12-31T20:01:35Z",
-      "last_checked": "2026-12-31T20:01:35Z",
+      "last_success_at": "2027-01-01T07:22:19Z",
+      "last_checked": "2027-01-01T07:22:19Z",
       "status": "ok",
       "count": 6
     },
@@ -83,6 +83,20 @@ window.LMRISE_NEWS = {
     }
   ],
   "items": [
+    {
+      "id": "190a79d7a6125fa8",
+      "title": "Prolongation des délais relatifs à l’organisation de la 55 session de la commission universitaire nationale",
+      "summary": "Prolongation des délais relatifs à l’organisation de la cinquante-cinquième (55) session de la commission",
+      "summary_kind": "publisher_excerpt",
+      "url": "https://www.mesrs.dz/fr/2026/12/prolongation-delais-de-la-cun-55",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-31",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr"
+    },
     {
       "id": "d701edf710c15ba7",
       "title": "Arrêté n° 2081 du 30 décembre 2026 portant ouverture d’un concours sur épreuves en vue de l’accès au grade de maître de conférences hospitalo-universitaire, classe A",
@@ -314,30 +328,6 @@ window.LMRISE_NEWS = {
       "curated": true
     },
     {
-      "id": "mesrs-habilitation-dec2026",
-      "title": {
-        "en": "MESRS announces the tenth habilitation application session",
-        "fr": "MESRS : ouverture de la dixième session d’habilitation universitaire",
-        "ar": "وزارة التعليم العالي تعلن الدورة العاشرة للتأهيل الجامعي"
-      },
-      "summary": {
-        "en": "The ministry has announced a new habilitation application session for eligible candidates. Applications must be submitted through the PROGRES platform from 9 to 31 December 2026. The official announcement provides the eligibility references and the session calendar.",
-        "fr": "Le ministère annonce une nouvelle session d’habilitation universitaire pour les candidats remplissant les conditions requises. Les candidatures sont à déposer sur la plateforme PROGRES du 9 au 31 décembre 2026. L’annonce officielle précise les références réglementaires et le calendrier de la session.",
-        "ar": "أعلنت الوزارة عن دورة جديدة للتأهيل الجامعي لفائدة المترشحين المستوفين للشروط. تُودَع الملفات عبر منصة PROGRES من 9 إلى 31 ديسمبر 2026. يتضمن الإعلان الرسمي المراجع التنظيمية المتعلقة بشروط الترشح ورزنامة الدورة."
-      },
-      "url": "https://www.mesrs.dz/fr/2026/12/organisation-de-la-cinquieme-5-eme-session-en-vue-de-lobtention-de-lhabilitation-universitaire-2",
-      "source": "MESRS Algeria",
-      "source_id": "mesrs",
-      "published_at": "2026-12-03",
-      "categories": [
-        "mesrs"
-      ],
-      "language": "fr",
-      "deadline": "2026-12-31",
-      "source_checked_at": "2026-12-08",
-      "curated": true
-    },
-    {
       "id": "uat-subotica-2026",
       "title": {
         "en": "Erasmus+ mobility: applications for Subotica close on 10 December",
@@ -362,6 +352,30 @@ window.LMRISE_NEWS = {
       ],
       "language": "ar",
       "deadline": "2026-12-10T23:00:00+01:00",
+      "source_checked_at": "2026-12-08",
+      "curated": true
+    },
+    {
+      "id": "mesrs-habilitation-dec2026",
+      "title": {
+        "en": "MESRS announces the tenth habilitation application session",
+        "fr": "MESRS : ouverture de la dixième session d’habilitation universitaire",
+        "ar": "وزارة التعليم العالي تعلن الدورة العاشرة للتأهيل الجامعي"
+      },
+      "summary": {
+        "en": "The ministry has announced a new habilitation application session for eligible candidates. Applications must be submitted through the PROGRES platform from 9 to 31 December 2026. The official announcement provides the eligibility references and the session calendar.",
+        "fr": "Le ministère annonce une nouvelle session d’habilitation universitaire pour les candidats remplissant les conditions requises. Les candidatures sont à déposer sur la plateforme PROGRES du 9 au 31 décembre 2026. L’annonce officielle précise les références réglementaires et le calendrier de la session.",
+        "ar": "أعلنت الوزارة عن دورة جديدة للتأهيل الجامعي لفائدة المترشحين المستوفين للشروط. تُودَع الملفات عبر منصة PROGRES من 9 إلى 31 ديسمبر 2026. يتضمن الإعلان الرسمي المراجع التنظيمية المتعلقة بشروط الترشح ورزنامة الدورة."
+      },
+      "url": "https://www.mesrs.dz/fr/2026/12/organisation-de-la-cinquieme-5-eme-session-en-vue-de-lobtention-de-lhabilitation-universitaire-2",
+      "source": "MESRS Algeria",
+      "source_id": "mesrs",
+      "published_at": "2026-12-03",
+      "categories": [
+        "mesrs"
+      ],
+      "language": "fr",
+      "deadline": "2026-12-31",
       "source_checked_at": "2026-12-08",
       "curated": true
     },
